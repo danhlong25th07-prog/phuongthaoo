@@ -1,0 +1,3154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đàm Phương Thảo | Nhật ký học tập – Ngôn ngữ &amp; Văn hóa Hàn Quốc</title>
+
+    <!-- Google Fonts hỗ trợ đầy đủ tiếng Việt: Cormorant Garamond (serif cổ điển) & Lora (serif đọc sách êm mắt) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           VINTAGE ROMANTIC & COTTAGECORE JOURNAL — ĐÀM PHƯƠNG THẢO
+           Ngôn ngữ & Văn hóa Hàn Quốc • ULIS – ĐHQGHN (26K2 • QHF13)
+           Nền xanh rêu sẫm sâu lắng cùng họa tiết trắng kem, ôm lấy những trang sách
+           kem ngà, điểm nhấn xanh rêu trầm và chữ nâu gỗ đậm tương phản dịu mắt.
+           ========================================================================== */
+        :root {
+            /* Nền ngoài xanh rêu sẫm (đồng điệu bức tường sau lưng trong avatar) */
+            --bg-moss-top: #1E3124;
+            --bg-moss-mid: #253A2B;
+            --bg-moss-bottom: #1A2B20;
+            --bg-nav: rgba(23, 37, 27, 0.93);
+
+            /* Sắc trắng kem cho chữ và họa tiết trên nền xanh rêu sẫm */
+            --cream-bright: #FAF5EA;
+            --cream-soft: #EBE2D1;
+            --cream-champagne: #E5CFA2;
+            --cream-line: rgba(246, 240, 228, 0.18);
+            --cream-line-strong: rgba(246, 240, 228, 0.34);
+
+            /* Thẻ giấy sách kem ngà ấm mắt (chống chói, tương phản rõ) */
+            --paper: rgba(252, 248, 240, 0.985);
+            --paper-solid: #FCF8F0;
+            --paper-pure: #FFFDF8;
+            --paper-warm: #F4ECDD;
+            --paper-tint: #E7EEE6;
+
+            /* Xanh rêu nhấn trên nền giấy kem */
+            --moss: #2E4A37;
+            --moss-deep: #1E3425;
+            --moss-soft: #E5ECE3;
+            --moss-mid: #4B6A55;
+            --moss-border: rgba(46, 74, 55, 0.34);
+
+            /* Nâu gỗ tối tăng tương phản rõ nét, đọc lâu không mỏi mắt */
+            --walnut: #20160F;
+            --walnut-mid: #35261C;
+            --walnut-muted: #4A392E;
+            --walnut-line: rgba(53, 38, 28, 0.20);
+            --walnut-line-strong: rgba(53, 38, 28, 0.42);
+
+            /* Đồng cổ / vàng da sách */
+            --brass: #73532B;
+            --brass-soft: #EFE3CC;
+
+            /* Đổ bóng sâu kiểu cuốn sách mở đặt trên mặt bàn rêu tối */
+            --shadow-book: 0 22px 52px rgba(9, 17, 11, 0.38), 0 4px 14px rgba(9, 17, 11, 0.24);
+            --shadow-hover: 0 28px 58px rgba(9, 17, 11, 0.46), 0 6px 18px rgba(9, 17, 11, 0.28);
+            --shadow-soft: 0 8px 20px rgba(32, 22, 15, 0.08);
+
+            --radius-lg: 20px;
+            --radius-md: 12px;
+            --ease-poetic: cubic-bezier(0.22, 0.80, 0.28, 1);
+            --transition: all 0.42s var(--ease-poetic);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Lora', Georgia, 'Times New Roman', serif;
+            background:
+                radial-gradient(circle at 12% 16%, rgba(235, 226, 209, 0.07), transparent 36%),
+                radial-gradient(circle at 86% 14%, rgba(229, 207, 162, 0.08), transparent 34%),
+                radial-gradient(circle at 80% 84%, rgba(235, 226, 209, 0.06), transparent 38%),
+                radial-gradient(circle at 18% 82%, rgba(88, 122, 97, 0.14), transparent 38%),
+                linear-gradient(160deg, var(--bg-moss-top) 0%, var(--bg-moss-mid) 52%, var(--bg-moss-bottom) 100%);
+            background-attachment: fixed;
+            color: var(--walnut);
+            line-height: 1.85;
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Kết cấu vải linen trắng kem cực nhẹ trên nền xanh rêu sẫm */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image:
+                radial-gradient(rgba(246, 240, 228, 0.055) 0.75px, transparent 0.75px),
+                linear-gradient(to right, rgba(246, 240, 228, 0.022) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(246, 240, 228, 0.022) 1px, transparent 1px);
+            background-size: 26px 26px, 76px 76px, 76px 76px;
+            z-index: -3;
+            pointer-events: none;
+        }
+
+        /* Khung viền tạp chí mảnh màu trắng kem quanh trang */
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 14px;
+            border: 1px solid rgba(246, 240, 228, 0.15);
+            border-radius: 6px;
+            pointer-events: none;
+            z-index: -2;
+        }
+
+        /* THANH TIẾN ĐỘ ĐỌC TRANG MẢNH MÀU KEM VÀNG */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, #B9CEB9, #FAF5EA, #E5CFA2);
+            z-index: 400;
+            transition: width 0.1s linear;
+        }
+
+        /* LỚP CÁNH HOA TRẮNG KEM BAY KHẼ TRÊN NỀN RÊU SẪM */
+        .petal-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .petal {
+            position: absolute;
+            top: -30px;
+            border-radius: 75% 25% 70% 30% / 60% 30% 70% 40%;
+            background: linear-gradient(135deg, rgba(255, 253, 248, 0.88), rgba(235, 226, 209, 0.56));
+            box-shadow: 0 2px 8px rgba(9, 17, 11, 0.20);
+            opacity: 0;
+            animation: petalDrift linear infinite;
+        }
+
+        .petal.leaf {
+            border-radius: 0 85% 0 85%;
+            background: linear-gradient(135deg, rgba(220, 229, 214, 0.56), rgba(169, 190, 168, 0.32));
+        }
+
+        @keyframes petalDrift {
+            0% {
+                transform: translate3d(0, -10px, 0) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.72; }
+            85% { opacity: 0.48; }
+            100% {
+                transform: translate3d(var(--drift-x, 85px), 106vh, 0) rotate(var(--spin, 340deg));
+                opacity: 0;
+            }
+        }
+
+        /* HỌA TIẾT THỰC VẬT, BƯỚM, KHÓA NHẠC & SÁCH TRẮNG KEM TRÊN NỀN RÊU SẪM */
+        .botanical-bg {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.58;
+            transition: transform 0.35s ease-out;
+        }
+
+        .botanical-bg svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            animation: gentleSway 10s ease-in-out infinite alternate;
+            transform-origin: center bottom;
+            filter: drop-shadow(0 4px 10px rgba(9, 17, 11, 0.18));
+        }
+
+        .botanical-bg.slow svg { animation-duration: 14s; animation-delay: -3s; }
+        .botanical-bg.reverse svg { animation-duration: 12s; animation-direction: alternate-reverse; }
+
+        @keyframes gentleSway {
+            0% { transform: rotate(-2.5deg) translateY(0); }
+            100% { transform: rotate(2.8deg) translateY(-8px); }
+        }
+
+        /* Chữ dọc thanh mảnh trắng kem bên lề phải */
+        .side-folio {
+            position: fixed;
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: rgba(246, 240, 228, 0.46);
+            pointer-events: none;
+            z-index: -1;
+            user-select: none;
+        }
+
+        /* DẢI REN VINTAGE DÙNG TRONG CÁC THẺ SÁCH KEM */
+        .lace-trim {
+            width: 100%;
+            height: 18px;
+            background-color: rgba(235, 225, 206, 0.62);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='18' viewBox='0 0 48 18'%3E%3Cpath d='M0 0 Q6 15 12 0 Q18 15 24 0 Q30 15 36 0 Q42 15 48 0' fill='%23FFFDF8' stroke='%2373532B' stroke-opacity='0.48' stroke-width='0.95'/%3E%3Ccircle cx='6' cy='5.5' r='1.5' fill='%23EFE6D5' stroke='%2373532B' stroke-opacity='0.46' stroke-width='0.7'/%3E%3Ccircle cx='18' cy='5.5' r='1.5' fill='%23EFE6D5' stroke='%2373532B' stroke-opacity='0.46' stroke-width='0.7'/%3E%3Ccircle cx='30' cy='5.5' r='1.5' fill='%23EFE6D5' stroke='%2373532B' stroke-opacity='0.46' stroke-width='0.7'/%3E%3Ccircle cx='42' cy='5.5' r='1.5' fill='%23EFE6D5' stroke='%2373532B' stroke-opacity='0.46' stroke-width='0.7'/%3E%3Ccircle cx='12' cy='12' r='1.15' fill='%232E4A37' fill-opacity='0.58'/%3E%3Ccircle cx='24' cy='12' r='1.15' fill='%232E4A37' fill-opacity='0.58'/%3E%3Ccircle cx='36' cy='12' r='1.15' fill='%232E4A37' fill-opacity='0.58'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+            background-position: center top;
+            pointer-events: none;
+        }
+
+        .lace-trim.flip { transform: rotate(180deg); }
+
+        /* DẢI HOA LÁ TRẮNG KEM NGĂN CÁCH MỤC TRÊN NỀN RÊU SẪM */
+        .floral-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin: 14px auto 0 auto;
+            width: 100%;
+            max-width: 320px;
+            opacity: 0.90;
+        }
+
+        .floral-divider::before,
+        .floral-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(246, 240, 228, 0.56), transparent);
+        }
+
+        /* ==========================================================================
+           THANH ĐIỀU HƯỚNG (NỀN RÊU SẪM DỊU, CHỮ TRẮNG KEM TƯƠNG PHẢN CAO)
+           ========================================================================== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 46px;
+            background: rgba(25, 41, 30, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            position: sticky;
+            top: 0;
+            z-index: 180;
+            border-bottom: 1px solid var(--cream-line);
+            transition: box-shadow 0.35s ease, background 0.35s ease;
+        }
+
+        .navbar.scrolled {
+            background: var(--bg-nav);
+            box-shadow: 0 10px 28px rgba(9, 17, 11, 0.34);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--cream-bright);
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid var(--cream-line-strong);
+            background: rgba(246, 240, 228, 0.12);
+            color: var(--cream-bright);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 16px;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: -0.5px;
+            transition: var(--transition);
+        }
+
+        .nav-brand:hover .brand-monogram {
+            background: var(--cream-bright);
+            color: var(--moss-deep);
+            transform: rotate(-8deg);
+        }
+
+        .nav-brand .brand-main {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            color: var(--cream-bright);
+            line-height: 1;
+        }
+
+        .nav-brand .brand-sub {
+            font-size: 10.6px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--cream-champagne);
+            border: 1px solid rgba(229, 207, 162, 0.45);
+            background: rgba(246, 240, 228, 0.08);
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 12.2px;
+            font-weight: 600;
+            color: var(--cream-soft);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1.3px;
+            padding: 5px 2px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--cream-champagne);
+            transform: translateX(-50%);
+            transition: width 0.35s var(--ease-poetic);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #FFFDF8;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        /* KHUNG NỘI DUNG THOÁNG KIỂU TẠP CHÍ */
+        .container {
+            max-width: 1120px;
+            margin: 48px auto 76px auto;
+            padding: 0 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 88px;
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.85s var(--ease-poetic), transform 0.85s var(--ease-poetic);
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================================================
+           HERO — TRANG SÁCH MỞ (KHUNG CHÂN DUNG VÒM CỔ ĐIỂN + BẢN GIỚI THIỆU)
+           ========================================================================== */
+        .hero-book {
+            position: relative;
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.38);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-book);
+            overflow: hidden;
+        }
+
+        .hero-book::before {
+            content: '';
+            position: absolute;
+            inset: 11px;
+            border: 1px solid rgba(46, 74, 55, 0.16);
+            border-radius: 12px;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            gap: 0;
+            position: relative;
+            align-items: stretch;
+        }
+
+        .hero-grid::before {
+            content: '';
+            position: absolute;
+            top: 28px;
+            bottom: 28px;
+            left: 380px;
+            width: 1px;
+            background: linear-gradient(180deg, transparent, rgba(53, 38, 28, 0.24) 15%, rgba(53, 38, 28, 0.24) 85%, transparent);
+            box-shadow: 0 0 18px 2px rgba(32, 22, 15, 0.06);
+            pointer-events: none;
+            z-index: 3;
+        }
+
+        /* Cột trái: Chân dung khung vòm viền ren */
+        .portrait-page {
+            padding: 42px 34px 36px 38px;
+            background:
+                radial-gradient(circle at 50% 24%, rgba(46, 74, 55, 0.08), transparent 62%),
+                linear-gradient(180deg, #F8F2E6 0%, #EFE6D6 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .portrait-frame-wrap {
+            position: relative;
+            width: 100%;
+            max-width: 298px;
+            transition: transform 0.35s ease;
+            will-change: transform;
+        }
+
+        .lace-mat {
+            padding: 12px;
+            background: var(--paper-pure);
+            border: 1px solid rgba(115, 83, 43, 0.42);
+            border-radius: 165px 165px 10px 10px;
+            box-shadow:
+                0 16px 34px rgba(32, 22, 15, 0.14),
+                inset 0 0 0 3px #FFFDF8,
+                inset 0 0 0 4px rgba(46, 74, 55, 0.24);
+            position: relative;
+        }
+
+        .lace-mat::before {
+            content: '';
+            position: absolute;
+            inset: -6px;
+            border: 1.5px dotted rgba(115, 83, 43, 0.46);
+            border-radius: 171px 171px 15px 15px;
+            pointer-events: none;
+        }
+
+        .avatar-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 4.85;
+            overflow: hidden;
+            border-radius: 152px 152px 6px 6px;
+            background: #2E4A37;
+            cursor: pointer;
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 52% 20%;
+            display: block;
+            transition: transform 0.85s var(--ease-poetic);
+        }
+
+        .portrait-frame-wrap:hover .avatar-frame img {
+            transform: scale(1.045);
+        }
+
+        .avatar-frame::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(125deg, transparent 30%, rgba(255, 251, 240, 0.26) 50%, transparent 70%);
+            transform: translateX(-130%);
+            transition: transform 0.9s ease;
+            pointer-events: none;
+        }
+
+        .portrait-frame-wrap:hover .avatar-frame::after {
+            transform: translateX(130%);
+        }
+
+        .portrait-sprig {
+            position: absolute;
+            bottom: -14px;
+            left: -20px;
+            width: 82px;
+            pointer-events: none;
+            filter: drop-shadow(0 6px 10px rgba(32, 22, 15, 0.16));
+            animation: gentleSway 7s ease-in-out infinite alternate;
+            transform-origin: bottom right;
+        }
+
+        .portrait-butterfly {
+            position: absolute;
+            top: 22px;
+            right: -18px;
+            width: 52px;
+            cursor: pointer;
+            filter: drop-shadow(0 5px 10px rgba(32, 22, 15, 0.20));
+            animation: flutter 4.2s ease-in-out infinite;
+            z-index: 6;
+        }
+
+        @keyframes flutter {
+            0%, 100% { transform: translateY(0) rotate(12deg) scaleX(1); }
+            25% { transform: translateY(-6px) rotate(18deg) scaleX(0.84); }
+            50% { transform: translateY(-2px) rotate(8deg) scaleX(1); }
+            75% { transform: translateY(-8px) rotate(14deg) scaleX(0.86); }
+        }
+
+        .portrait-hint {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 253, 248, 0.95);
+            color: var(--moss-deep);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(46, 74, 55, 0.28);
+            white-space: nowrap;
+            box-shadow: 0 4px 12px rgba(32, 22, 15, 0.18);
+        }
+
+        .portrait-caption {
+            margin-top: 24px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .portrait-caption .folio-label {
+            font-size: 10.8px;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--moss);
+            font-weight: 600;
+        }
+
+        .portrait-caption h1 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 35px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--walnut);
+            margin-top: 4px;
+        }
+
+        .portrait-caption .major-line {
+            font-size: 13px;
+            font-style: italic;
+            color: var(--walnut-muted);
+            margin-top: 4px;
+        }
+
+        .portrait-meta {
+            list-style: none;
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--walnut-line);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .portrait-meta li {
+            font-size: 13.2px;
+            color: var(--walnut-mid);
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            border-bottom: 1px dotted rgba(53, 38, 28, 0.20);
+            padding-bottom: 5px;
+        }
+
+        .portrait-meta li:last-child { border-bottom: none; padding-bottom: 0; }
+
+        .portrait-meta strong {
+            font-weight: 700;
+            color: var(--walnut);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            flex-shrink: 0;
+        }
+
+        .portrait-meta span {
+            text-align: right;
+            color: var(--walnut-mid);
+        }
+
+        /* Cột phải: Giới thiệu cá nhân nổi bật */
+        .editorial-page {
+            padding: 46px 50px 42px 48px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .corner-flourish {
+            position: absolute;
+            top: 22px;
+            right: 24px;
+            width: 68px;
+            opacity: 0.48;
+            pointer-events: none;
+        }
+
+        .chapter-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 11.4px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--moss);
+            margin-bottom: 12px;
+        }
+
+        .chapter-kicker::before {
+            content: '';
+            width: 28px;
+            height: 1px;
+            background: var(--moss);
+        }
+
+        .editorial-page h2 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 46px;
+            font-weight: 700;
+            line-height: 1.12;
+            color: var(--walnut);
+            margin-bottom: 10px;
+            padding-right: 48px;
+        }
+
+        .editorial-page h2 em {
+            font-style: italic;
+            font-weight: 600;
+            color: var(--moss);
+        }
+
+        .typing-line {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 20.5px;
+            font-style: italic;
+            font-weight: 600;
+            color: var(--brass);
+            min-height: 30px;
+            margin-bottom: 18px;
+        }
+
+        .typing-cursor {
+            display: inline-block;
+            width: 1.5px;
+            height: 19px;
+            background: var(--brass);
+            animation: caretBlink 0.9s step-end infinite;
+        }
+
+        @keyframes caretBlink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .intro-lead {
+            font-size: 15.3px;
+            color: var(--walnut-mid);
+            line-height: 1.88;
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        .intro-lead.drop-cap::first-letter {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 0.78;
+            float: left;
+            margin: 6px 11px 0 0;
+            color: var(--moss);
+        }
+
+        .major-quote {
+            margin: 18px 0 22px 0;
+            padding: 16px 20px 16px 22px;
+            background: linear-gradient(90deg, var(--moss-soft) 0%, rgba(244, 236, 221, 0.72) 100%);
+            border-left: 3px solid var(--moss);
+            border-radius: 0 10px 10px 0;
+            position: relative;
+        }
+
+        .major-quote .quote-tag {
+            display: block;
+            font-size: 10.8px;
+            font-weight: 700;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: var(--moss-deep);
+            margin-bottom: 5px;
+        }
+
+        .major-quote p {
+            font-size: 14.4px;
+            font-style: italic;
+            color: var(--walnut-mid);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .journal-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0;
+            border-top: 1px solid var(--walnut-line);
+            border-bottom: 1px solid var(--walnut-line);
+            padding: 14px 0;
+            margin-bottom: 24px;
+        }
+
+        .j-stat {
+            text-align: center;
+            padding: 0 10px;
+            border-right: 1px solid var(--walnut-line);
+        }
+
+        .j-stat:last-child { border-right: none; }
+
+        .j-stat .val {
+            display: block;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 29px;
+            font-weight: 700;
+            color: var(--moss-deep);
+            line-height: 1.1;
+        }
+
+        .j-stat .lbl {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.1px;
+            text-transform: uppercase;
+            color: var(--walnut-muted);
+            margin-top: 2px;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .btn-moss {
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--moss);
+            color: #FFFDF8;
+            padding: 12px 26px;
+            border-radius: 999px;
+            border: 1px solid var(--moss-deep);
+            text-decoration: none;
+            font-size: 12.6px;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            transition: var(--transition);
+            box-shadow: 0 10px 20px rgba(30, 52, 37, 0.24);
+        }
+
+        .btn-moss::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -80%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255, 253, 248, 0.28), transparent);
+            transform: skewX(-20deg);
+            animation: softSheen 5s ease-in-out infinite;
+        }
+
+        @keyframes softSheen {
+            0%, 62% { left: -80%; }
+            100% { left: 145%; }
+        }
+
+        .btn-moss:hover {
+            background: var(--moss-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 14px 26px rgba(30, 52, 37, 0.32);
+        }
+
+        .btn-linen {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--paper-pure);
+            color: var(--walnut);
+            padding: 12px 26px;
+            border-radius: 999px;
+            border: 1px solid var(--walnut-line-strong);
+            text-decoration: none;
+            font-size: 12.6px;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            transition: var(--transition);
+        }
+
+        .btn-linen:hover {
+            background: var(--paper-warm);
+            border-color: var(--moss);
+            color: var(--moss-deep);
+            transform: translateY(-2px);
+        }
+
+        .hero-seal {
+            position: absolute;
+            bottom: 24px;
+            right: 34px;
+            width: 66px;
+            height: 66px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 32% 30%, #44654E 0%, #2B4332 72%, #1D3023 100%);
+            color: #F6EFE2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            line-height: 1.05;
+            box-shadow:
+                0 6px 14px rgba(32, 22, 15, 0.26),
+                inset 0 0 0 3px rgba(246, 239, 226, 0.26),
+                inset 0 0 0 5px rgba(29, 48, 35, 0.55);
+            transform: rotate(-10deg);
+            cursor: pointer;
+            transition: transform 0.35s ease;
+            user-select: none;
+        }
+
+        .hero-seal:hover {
+            transform: rotate(0deg) scale(1.08);
+        }
+
+        .hero-seal span { font-size: 9.5px; letter-spacing: 1.4px; text-transform: uppercase; }
+        .hero-seal strong { font-size: 16px; font-style: italic; font-weight: 700; margin: 1px 0; }
+
+        /* ==========================================================================
+           TIÊU ĐỀ MỤC TRẮNG KEM NỔI BẬT TRÊN NỀN XANH RÊU SẪM
+           ========================================================================== */
+        .section-head {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-head .sec-kicker {
+            display: inline-block;
+            font-size: 11.4px;
+            font-weight: 600;
+            letter-spacing: 2.3px;
+            text-transform: uppercase;
+            color: var(--cream-champagne);
+            margin-bottom: 8px;
+        }
+
+        .section-head h3 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 44px;
+            font-weight: 700;
+            color: var(--cream-bright);
+            line-height: 1.16;
+            text-shadow: 0 2px 12px rgba(9, 17, 11, 0.26);
+        }
+
+        .section-head p {
+            color: var(--cream-soft);
+            font-size: 15px;
+            max-width: 610px;
+            margin: 10px auto 0 auto;
+            font-style: italic;
+        }
+
+        /* Biến thể tiêu đề nằm bên trong thẻ giấy kem */
+        .section-head.on-paper .sec-kicker { color: var(--moss); }
+        .section-head.on-paper h3 { color: var(--walnut); text-shadow: none; }
+        .section-head.on-paper p { color: var(--walnut-muted); }
+
+        /* ==========================================================================
+           GÓC SỞ THÍCH & MINH HỌA TƯƠNG TÁC THEO TỪNG SỞ THÍCH
+           ========================================================================== */
+        .hobbies-panel {
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.36);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-book);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hobbies-inner {
+            padding: 44px 44px 42px 44px;
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 38px;
+            align-items: start;
+        }
+
+        .hobby-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hobby-item {
+            display: grid;
+            grid-template-columns: 46px 1fr;
+            gap: 16px;
+            align-items: start;
+            padding: 15px 18px;
+            border: 1px solid var(--walnut-line);
+            border-radius: var(--radius-md);
+            background: var(--paper-pure);
+            cursor: pointer;
+            text-align: left;
+            font-family: inherit;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        .hobby-item:hover,
+        .hobby-item.active {
+            border-color: var(--moss);
+            background: var(--moss-soft);
+            transform: translateX(6px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .hobby-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--paper-warm);
+            border: 1px solid rgba(115, 83, 43, 0.34);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--moss-deep);
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+
+        .hobby-item.active .hobby-icon,
+        .hobby-item:hover .hobby-icon {
+            background: var(--moss);
+            color: #FFFDF8;
+            border-color: var(--moss-deep);
+        }
+
+        .hobby-item h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 22.5px;
+            font-weight: 700;
+            color: var(--walnut);
+            line-height: 1.2;
+            margin-bottom: 3px;
+        }
+
+        .hobby-item p {
+            font-size: 13.8px;
+            color: var(--walnut-muted);
+            line-height: 1.66;
+        }
+
+        /* Khối trưng bày chi tiết + minh họa đổi theo sở thích bên phải */
+        .hobby-spotlight {
+            background: linear-gradient(165deg, #F8F2E6 0%, #EDE3D0 100%);
+            border: 1px solid var(--walnut-line-strong);
+            border-radius: var(--radius-md);
+            padding: 28px 26px 26px 26px;
+            position: relative;
+            box-shadow: inset 0 0 0 4px rgba(255, 253, 248, 0.65);
+        }
+
+        .hobby-spotlight .sp-kicker {
+            font-size: 10.8px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--brass);
+            font-weight: 700;
+        }
+
+        .hobby-spotlight h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 31px;
+            font-weight: 700;
+            color: var(--moss-deep);
+            margin: 6px 0 10px 0;
+            line-height: 1.18;
+            transition: opacity 0.25s ease;
+        }
+
+        .hobby-spotlight .sp-text {
+            font-size: 14.5px;
+            color: var(--walnut-mid);
+            line-height: 1.82;
+            min-height: 82px;
+            transition: opacity 0.25s ease;
+        }
+
+        .hobby-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px dashed var(--walnut-line-strong);
+        }
+
+        .tag-linen {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--walnut-mid);
+            background: var(--paper-pure);
+            border: 1px solid var(--walnut-line);
+            padding: 4px 12px;
+            border-radius: 999px;
+        }
+
+        /* KHUNG MINH HỌA ĐỘNG CHO 5 MỤC SỞ THÍCH */
+        .hobby-scene-wrap {
+            margin-top: 20px;
+        }
+
+        .hobby-scene {
+            display: none;
+            animation: sceneIn 0.42s var(--ease-poetic);
+        }
+
+        .hobby-scene.active {
+            display: block;
+        }
+
+        @keyframes sceneIn {
+            from { opacity: 0; transform: translateY(10px) scale(0.985); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* Hộp nền gỗ nâu tối đồng bộ cho cả 5 minh họa */
+        .scene-frame {
+            padding: 15px 16px 14px 16px;
+            background: linear-gradient(160deg, #2D2018 0%, #201610 100%);
+            border-radius: 10px;
+            border: 1px solid #160F0A;
+            box-shadow: 0 12px 24px rgba(32, 22, 15, 0.20), inset 0 1px 0 rgba(246, 240, 228, 0.16);
+        }
+
+        .scene-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #EDE4D3;
+            font-size: 11px;
+            letter-spacing: 1.1px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .scene-action-btn {
+            background: rgba(246, 240, 228, 0.14);
+            border: 1px solid rgba(246, 240, 228, 0.36);
+            color: #FAF5EA;
+            font-family: 'Lora', serif;
+            font-size: 11px;
+            padding: 3px 11px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: background 0.25s ease, border-color 0.25s ease;
+        }
+
+        .scene-action-btn:hover {
+            background: var(--moss);
+            border-color: var(--cream-champagne);
+        }
+
+        .scene-art {
+            position: relative;
+            background: linear-gradient(180deg, #FBF6EC 0%, #EFE5D3 100%);
+            border-radius: 7px;
+            border: 1px solid rgba(229, 207, 162, 0.45);
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: inset 0 0 18px rgba(53, 38, 28, 0.08);
+        }
+
+        .scene-art svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        /* Đàn piano mini (chỉ hiện ở mục Chơi piano & nghe nhạc) */
+        .piano-keys {
+            position: relative;
+            display: flex;
+            height: 92px;
+            user-select: none;
+            gap: 2px;
+        }
+
+        .white-key {
+            flex: 1;
+            background: linear-gradient(180deg, #FFFDF7 0%, #EFE5D4 100%);
+            border: 1px solid rgba(32, 22, 15, 0.28);
+            border-radius: 0 0 5px 5px;
+            cursor: pointer;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 6px;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--walnut-mid);
+            transition: transform 0.08s ease, background 0.12s ease;
+        }
+
+        .white-key:hover {
+            background: linear-gradient(180deg, #FFFFFF 0%, #E3ECE2 100%);
+        }
+
+        .white-key.pressed {
+            background: linear-gradient(180deg, #D8E4D8 0%, #BED2BF 100%);
+            transform: translateY(2px);
+            box-shadow: inset 0 2px 6px rgba(32, 22, 15, 0.24);
+        }
+
+        .black-key {
+            position: absolute;
+            top: 0;
+            width: 8.5%;
+            height: 54%;
+            background: linear-gradient(180deg, #3C2B20 0%, #1C130E 100%);
+            border-radius: 0 0 4px 4px;
+            border: 1px solid #140D09;
+            cursor: pointer;
+            z-index: 4;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.35);
+            transition: transform 0.08s ease, background 0.12s ease;
+        }
+
+        .black-key.pressed {
+            transform: translateY(2px);
+            background: linear-gradient(180deg, #3B5744 0%, #203326 100%);
+        }
+
+        /* 1. Cuộn phim quay */
+        .reel-spin {
+            transform-origin: center;
+            transform-box: fill-box;
+        }
+        .scene-art.rolling .reel-spin {
+            animation: spinReel 2.2s linear infinite;
+        }
+        @keyframes spinReel {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .scene-art .film-glow {
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .scene-art.rolling .film-glow {
+            opacity: 1;
+        }
+
+        /* 2. Máy ảnh chớp đèn nhẹ & in ảnh nhỏ */
+        .camera-flash {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 45%, rgba(255, 253, 245, 0.95), rgba(255, 250, 232, 0.45) 55%, transparent 80%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        .scene-art.flashing .camera-flash {
+            animation: flashPop 0.55s ease-out;
+        }
+        @keyframes flashPop {
+            0% { opacity: 0.95; }
+            100% { opacity: 0; }
+        }
+        .polaroid-mini {
+            position: absolute;
+            right: 22px;
+            bottom: -74px;
+            width: 56px;
+            height: 66px;
+            background: #FFFDF8;
+            border: 1px solid rgba(53, 38, 28, 0.35);
+            border-radius: 3px;
+            padding: 4px 4px 12px 4px;
+            box-shadow: 0 6px 14px rgba(32, 22, 15, 0.20);
+            transform: rotate(7deg);
+            transition: bottom 0.65s var(--ease-poetic), transform 0.65s var(--ease-poetic);
+        }
+        .scene-art.photo-out .polaroid-mini {
+            bottom: 18px;
+            transform: rotate(6deg);
+        }
+
+        /* 3. Vũ công lắc nhẹ / xoay duyên dáng */
+        .dancer-figure {
+            transform-origin: center bottom;
+            transform-box: fill-box;
+            animation: dancerSway 4.8s ease-in-out infinite;
+        }
+        @keyframes dancerSway {
+            0%, 100% { transform: rotate(-2.5deg) translateY(0); }
+            50% { transform: rotate(2.8deg) translateY(-4px); }
+        }
+        .scene-art.twirling .dancer-figure {
+            animation: dancerTwirl 1.15s var(--ease-poetic);
+        }
+        @keyframes dancerTwirl {
+            0% { transform: scaleX(1) translateY(0); }
+            30% { transform: scaleX(0.18) translateY(-8px); }
+            65% { transform: scaleX(1.06) translateY(-4px); }
+            100% { transform: scaleX(1) translateY(0); }
+        }
+
+        /* 4. Quyển sách mở lật trang nhẹ */
+        .book-flip-leaf {
+            transform-origin: left center;
+            transform-box: fill-box;
+            opacity: 0;
+        }
+        .scene-art.flipping .book-flip-leaf {
+            animation: leafTurn 0.9s var(--ease-poetic);
+        }
+        @keyframes leafTurn {
+            0% { opacity: 0.95; transform: scaleX(1); }
+            48% { opacity: 0.92; transform: scaleX(0.05) skewY(-8deg); }
+            52% { opacity: 0.92; transform: scaleX(-0.05) skewY(8deg); }
+            100% { opacity: 0; transform: scaleX(-1); }
+        }
+
+        /* ==========================================================================
+           ĐỊNH HƯỚNG (3 CỘT TẠP CHÍ CHỮ SỐ LA MÃ)
+           ========================================================================== */
+        .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+
+        .focus-card {
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.34);
+            border-radius: var(--radius-md);
+            padding: 36px 28px 32px 28px;
+            box-shadow: var(--shadow-book);
+            position: relative;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .focus-card::before {
+            content: '';
+            position: absolute;
+            inset: 9px;
+            border: 1px solid rgba(46, 74, 55, 0.16);
+            border-radius: 7px;
+            pointer-events: none;
+        }
+
+        .focus-card:nth-child(2) {
+            transform: translateY(-10px);
+            border-top: 3px solid var(--cream-champagne);
+        }
+
+        .focus-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--cream-champagne);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .roman-num {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 38px;
+            font-style: italic;
+            font-weight: 600;
+            color: var(--moss);
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+
+        .focus-card h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--walnut);
+            margin-bottom: 10px;
+        }
+
+        .focus-card p {
+            font-size: 14.4px;
+            color: var(--walnut-mid);
+            line-height: 1.8;
+        }
+
+        /* ==========================================================================
+           NHẬT KÝ 6 TUẦN (LƯỚI 3×2 GỌN SẠCH)
+           ========================================================================== */
+        .diary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .week-card {
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.34);
+            border-radius: var(--radius-md);
+            padding: 34px 25px 26px 25px;
+            box-shadow: var(--shadow-book);
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            cursor: pointer;
+            position: relative;
+            transition: var(--transition);
+            overflow: hidden;
+        }
+
+        .week-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 26px;
+            width: 18px;
+            height: 22px;
+            background: var(--moss);
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+            transition: height 0.35s var(--ease-poetic), background 0.35s ease;
+        }
+
+        .week-card:nth-child(3n+2)::before { background: var(--brass); }
+        .week-card:nth-child(3n)::before { background: var(--walnut-mid); }
+
+        .week-card:hover::before { height: 30px; }
+
+        .week-card::after {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border: 1px solid rgba(53, 38, 28, 0.10);
+            border-radius: 7px;
+            pointer-events: none;
+        }
+
+        .week-card:hover,
+        .week-card:focus-visible {
+            transform: translateY(-7px);
+            border-color: var(--cream-champagne);
+            box-shadow: var(--shadow-hover);
+            background: var(--paper-pure);
+            outline: none;
+        }
+
+        .week-top {
+            display: flex;
+            align-items: center;
+            padding-left: 30px;
+        }
+
+        .week-label {
+            font-size: 11.4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.7px;
+            color: var(--moss-deep);
+        }
+
+        .week-card h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 25.5px;
+            font-weight: 700;
+            color: var(--walnut);
+            line-height: 1.24;
+            margin-top: 4px;
+        }
+
+        .week-card p {
+            font-size: 14px;
+            color: var(--walnut-mid);
+            line-height: 1.76;
+            flex-grow: 1;
+        }
+
+        .card-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 12px;
+            border-top: 1px dashed rgba(53, 38, 28, 0.22);
+            margin-top: 4px;
+        }
+
+        .card-file {
+            font-size: 11.8px;
+            color: var(--brass);
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .card-btn {
+            background: none;
+            border: none;
+            color: var(--moss-deep);
+            font-family: 'Lora', serif;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .week-card:hover .card-btn {
+            color: var(--moss);
+            transform: translateX(4px);
+        }
+
+        /* ==========================================================================
+           TỦ BÁO CÁO PDF (3×2)
+           ========================================================================== */
+        .files-panel {
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.36);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-book);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .files-inner {
+            padding: 44px 44px 46px 44px;
+            text-align: center;
+        }
+
+        .file-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 28px;
+        }
+
+        .file-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            padding: 22px 16px;
+            background: var(--paper-warm);
+            border: 1px solid rgba(115, 83, 43, 0.34);
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            color: var(--walnut);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .file-link .file-num {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 25px;
+            font-weight: 700;
+            color: var(--walnut);
+            line-height: 1.1;
+        }
+
+        .file-link .file-sub {
+            font-size: 13px;
+            font-style: italic;
+            color: var(--moss-deep);
+            font-weight: 500;
+        }
+
+        .file-link .file-ext {
+            font-size: 10.8px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--brass);
+            margin-top: 4px;
+        }
+
+        .file-link:hover {
+            background: var(--moss-soft);
+            border-color: var(--moss);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(30, 52, 37, 0.14);
+        }
+
+        /* ==========================================================================
+           LỜI KẾT + DẤU SÁP
+           ========================================================================== */
+        .conclusion-card {
+            background: var(--paper);
+            border: 1px solid rgba(229, 207, 162, 0.36);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-book);
+            overflow: hidden;
+            position: relative;
+            text-align: center;
+        }
+
+        .conclusion-inner {
+            padding: 50px 58px 48px 58px;
+            position: relative;
+        }
+
+        .conclusion-inner::before {
+            content: '';
+            position: absolute;
+            inset: 16px;
+            border: 1px solid rgba(115, 83, 43, 0.24);
+            border-radius: 12px;
+            pointer-events: none;
+        }
+
+        .conclusion-tag {
+            display: inline-block;
+            font-size: 11.4px;
+            font-weight: 700;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--moss);
+            margin-bottom: 8px;
+        }
+
+        .conclusion-card h2 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 40px;
+            font-weight: 700;
+            font-style: italic;
+            color: var(--walnut);
+            margin-bottom: 20px;
+        }
+
+        .conclusion-card p {
+            max-width: 760px;
+            margin: 0 auto 14px auto;
+            font-size: 15.1px;
+            color: var(--walnut-mid);
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .sig-row {
+            margin-top: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .signature {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 36px;
+            font-weight: 600;
+            font-style: italic;
+            color: var(--moss-deep);
+        }
+
+        .wax-seal {
+            width: 66px;
+            height: 66px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 32%, #44654E 0%, #2B4332 70%, #1D3023 100%);
+            color: #F6EFE2;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.05;
+            box-shadow:
+                0 6px 14px rgba(32, 22, 15, 0.24),
+                inset 0 0 0 3px rgba(246, 239, 226, 0.26),
+                inset 0 0 0 5px rgba(29, 48, 35, 0.55);
+            transform: rotate(-8deg);
+            cursor: pointer;
+            transition: transform 0.35s ease;
+            user-select: none;
+        }
+
+        .wax-seal:hover { transform: rotate(0deg) scale(1.08); }
+        .wax-seal span { font-size: 9px; letter-spacing: 1.2px; text-transform: uppercase; }
+        .wax-seal strong { font-size: 13px; font-weight: 700; margin: 2px 0; }
+
+        footer {
+            text-align: center;
+            padding: 0 24px 48px 24px;
+            font-size: 13.4px;
+            color: var(--cream-soft);
+            font-style: italic;
+        }
+
+        footer .footer-orn {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--cream-champagne);
+            letter-spacing: 6px;
+            font-style: normal;
+            font-size: 13px;
+        }
+
+        /* ==========================================================================
+           MODAL TRANG SÁCH CHI TIẾT
+           ========================================================================== */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(14, 24, 17, 0.66);
+            backdrop-filter: blur(7px);
+            -webkit-backdrop-filter: blur(7px);
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .modal-box {
+            background: var(--paper-solid);
+            max-width: 700px;
+            width: 100%;
+            margin: 4% auto;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(229, 207, 162, 0.55);
+            box-shadow: 0 30px 70px rgba(6, 12, 8, 0.48);
+            position: relative;
+            animation: pageOpen 0.38s var(--ease-poetic);
+            overflow: hidden;
+        }
+
+        @keyframes pageOpen {
+            from { opacity: 0; transform: scale(0.95) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .modal-content {
+            padding: 34px 40px 32px 40px;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 24px;
+            right: 26px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid var(--walnut-line-strong);
+            background: var(--paper-warm);
+            color: var(--walnut);
+            font-size: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .close-btn:hover {
+            background: var(--moss);
+            color: #FFFDF8;
+            border-color: var(--moss-deep);
+            transform: rotate(90deg);
+        }
+
+        .modal-sub {
+            font-size: 11.2px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            color: var(--moss);
+            margin-bottom: 6px;
+        }
+
+        .modal-title {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 33px;
+            font-weight: 700;
+            color: var(--walnut);
+            line-height: 1.2;
+            padding-right: 42px;
+            margin-bottom: 8px;
+        }
+
+        .modal-meta {
+            font-size: 13.4px;
+            font-style: italic;
+            color: var(--walnut-muted);
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--walnut-line);
+        }
+
+        .modal-item {
+            background: var(--paper-warm);
+            border-left: 3px solid var(--moss);
+            padding: 13px 17px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 11px;
+            font-size: 14.4px;
+            color: var(--walnut-mid);
+            line-height: 1.78;
+        }
+
+        .modal-extra-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 6px;
+            font-size: 13.6px;
+            font-weight: 600;
+            color: var(--moss-deep);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            font-style: italic;
+        }
+
+        .modal-footer-row {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px dashed var(--walnut-line-strong);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .modal-nav-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .modal-step-btn {
+            background: var(--paper-pure);
+            border: 1px solid var(--walnut-line-strong);
+            color: var(--walnut);
+            font-family: 'Lora', serif;
+            font-size: 12.6px;
+            font-weight: 500;
+            padding: 7px 14px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .modal-step-btn:hover {
+            background: var(--moss-soft);
+            border-color: var(--moss);
+            color: var(--moss-deep);
+        }
+
+        .modal-pdf-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--moss);
+            color: #FFFDF8;
+            padding: 10px 22px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 12.8px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            transition: var(--transition);
+        }
+
+        .modal-pdf-btn:hover {
+            background: var(--moss-deep);
+            transform: translateY(-2px);
+        }
+
+        /* Hiệu ứng bung hoa/nốt nhạc trắng kem khi nhấn ảnh hoặc dấu sáp */
+        .burst-particle {
+            position: fixed;
+            pointer-events: none;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 19px;
+            z-index: 9999;
+            animation: burstOut 1.05s ease-out forwards;
+            text-shadow: 0 2px 6px rgba(9, 17, 11, 0.25);
+        }
+
+        @keyframes burstOut {
+            0% { opacity: 1; transform: translate(0, 0) scale(0.95) rotate(0deg); }
+            100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.55) rotate(36deg); }
+        }
+
+        /* ==========================================================================
+           RESPONSIVE
+           ========================================================================== */
+        @media (max-width: 980px) {
+            body::after, .side-folio { display: none; }
+            .navbar {
+                padding: 14px 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+            .nav-links { gap: 15px; flex-wrap: wrap; justify-content: center; }
+            .nav-links a { font-size: 11.4px; }
+            .container { padding: 0 18px; gap: 68px; margin-top: 28px; }
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-grid::before { display: none; }
+            .portrait-page {
+                padding: 36px 24px 30px 24px;
+                border-bottom: 1px solid var(--walnut-line);
+            }
+            .editorial-page { padding: 34px 26px 40px 26px; }
+            .editorial-page h2 { font-size: 36px; padding-right: 0; }
+            .corner-flourish, .hero-seal { display: none; }
+            .hobbies-inner { grid-template-columns: 1fr; padding: 30px 22px; gap: 26px; }
+            .focus-grid,
+            .diary-grid,
+            .file-grid { grid-template-columns: 1fr; }
+            .focus-card:nth-child(2) { transform: none; }
+            .files-inner { padding: 34px 22px; }
+            .conclusion-inner { padding: 38px 24px; }
+            .modal-content { padding: 28px 22px; }
+            .modal-title { font-size: 27px; }
+            .botanical-bg { opacity: 0.30; transform: scale(0.75); }
+        }
+
+        @media (max-width: 480px) {
+            .journal-stats { grid-template-columns: 1fr; gap: 12px; }
+            .j-stat { border-right: none; border-bottom: 1px solid var(--walnut-line); padding-bottom: 10px; }
+            .j-stat:last-child { border-bottom: none; padding-bottom: 0; }
+            .piano-keys { height: 78px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .petal-layer { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- CÁNH HOA TRẮNG KEM & LÁ NHẠT BAY KHẼ TRÊN NỀN RÊU SẪM -->
+    <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
+
+    <!-- CHỮ DỌC TRẮNG KEM BÊN LỀ PHẢI -->
+    <div class="side-folio" aria-hidden="true">ULIS • 26K2 • NGÔN NGỮ &amp; VĂN HÓA HÀN QUỐC</div>
+
+    <!-- HỌA TIẾT THỰC VẬT, BƯỚM, KHÓA NHẠC & SÁCH TRẮNG KEM TRÊN NỀN XANH RÊU SẪM -->
+    <div class="botanical-bg slow" data-parallax="16" style="top: 9%; left: 1%; width: 130px;">
+        <svg viewBox="0 0 130 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M22 208 C36 155, 52 96, 86 24" stroke="#FAF4E8" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M40 148 C18 140, 10 120, 18 106 C32 114, 42 128, 40 148 Z" fill="rgba(250,244,232,0.18)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <path d="M48 124 C70 122, 86 106, 86 88 C68 92, 54 106, 48 124 Z" fill="rgba(250,244,232,0.22)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <path d="M62 88 C42 78, 36 58, 46 44 C58 54, 66 70, 62 88 Z" fill="rgba(250,244,232,0.18)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <path d="M72 62 C92 58, 106 44, 106 28 C90 32, 78 46, 72 62 Z" fill="rgba(250,244,232,0.22)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <circle cx="86" cy="24" r="6" fill="#FAF4E8" fill-opacity="0.88" stroke="#FAF4E8" stroke-width="0.9"/>
+            <circle cx="78" cy="18" r="5" fill="#FAF4E8" fill-opacity="0.82" stroke="#FAF4E8" stroke-width="0.9"/>
+            <circle cx="94" cy="19" r="5" fill="#FAF4E8" fill-opacity="0.82" stroke="#FAF4E8" stroke-width="0.9"/>
+            <circle cx="86" cy="22" r="2.2" fill="#D5BC8A"/>
+        </svg>
+    </div>
+
+    <div class="botanical-bg reverse" data-parallax="22" style="top: 15%; right: 2%; width: 96px;">
+        <svg viewBox="0 0 110 86" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M55 44 C38 14, 10 18, 14 42 C18 60, 40 58, 55 46 Z" fill="rgba(250,244,232,0.18)" stroke="#FAF4E8" stroke-width="1.25"/>
+            <path d="M55 46 C36 52, 22 68, 32 76 C44 82, 54 64, 55 48 Z" fill="rgba(235,226,209,0.22)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <path d="M55 44 C72 14, 100 18, 96 42 C92 60, 70 58, 55 46 Z" fill="rgba(250,244,232,0.18)" stroke="#FAF4E8" stroke-width="1.25"/>
+            <path d="M55 46 C74 52, 88 68, 78 76 C66 82, 56 64, 55 48 Z" fill="rgba(235,226,209,0.22)" stroke="#FAF4E8" stroke-width="1.15"/>
+            <line x1="55" y1="28" x2="55" y2="66" stroke="#FAF4E8" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M55 28 C52 20, 47 16, 44 15" stroke="#FAF4E8" stroke-width="1" stroke-linecap="round"/>
+            <path d="M55 28 C58 20, 63 16, 66 15" stroke="#FAF4E8" stroke-width="1" stroke-linecap="round"/>
+            <circle cx="34" cy="37" r="2.2" fill="#E5CFA2" opacity="0.85"/>
+            <circle cx="76" cy="37" r="2.2" fill="#E5CFA2" opacity="0.85"/>
+        </svg>
+    </div>
+
+    <div class="botanical-bg" data-parallax="14" style="top: 52%; left: 1.5%; width: 102px;">
+        <svg viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 32 Q55 18 102 34" stroke="#EBE2D1" stroke-opacity="0.72" stroke-width="0.95"/>
+            <path d="M8 42 Q55 28 102 44" stroke="#EBE2D1" stroke-opacity="0.72" stroke-width="0.95"/>
+            <path d="M8 52 Q55 38 102 54" stroke="#EBE2D1" stroke-opacity="0.72" stroke-width="0.95"/>
+            <path d="M40 62 V26 L68 18 V52" stroke="#FAF4E8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="35" cy="63" rx="6" ry="4.5" transform="rotate(-18 35 63)" fill="#FAF4E8"/>
+            <ellipse cx="63" cy="53" rx="6" ry="4.5" transform="rotate(-18 63 53)" fill="#FAF4E8"/>
+            <circle cx="84" cy="24" r="3.2" fill="#E5CFA2" stroke="#FAF4E8" stroke-width="0.9"/>
+        </svg>
+    </div>
+
+    <div class="botanical-bg slow" data-parallax="18" style="bottom: 7%; right: 2%; width: 118px;">
+        <svg viewBox="0 0 130 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M14 68 C34 58, 52 60, 65 68 C78 60, 96 58, 116 68 L112 28 C94 20, 78 22, 65 30 C52 22, 36 20, 18 28 Z" fill="rgba(250,244,232,0.16)" stroke="#FAF4E8" stroke-width="1.3"/>
+            <line x1="65" y1="30" x2="65" y2="68" stroke="#E5CFA2" stroke-width="1.2"/>
+            <path d="M26 36 C36 33, 46 34, 56 38" stroke="#FAF4E8" stroke-opacity="0.68" stroke-width="0.85"/>
+            <path d="M26 45 C36 42, 46 43, 56 47" stroke="#FAF4E8" stroke-opacity="0.68" stroke-width="0.85"/>
+            <path d="M74 38 C84 34, 94 33, 104 36" stroke="#FAF4E8" stroke-opacity="0.68" stroke-width="0.85"/>
+            <path d="M74 47 C84 43, 94 42, 104 45" stroke="#FAF4E8" stroke-opacity="0.68" stroke-width="0.85"/>
+            <path d="M98 76 C108 66, 116 58, 122 48" stroke="#FAF4E8" stroke-width="1.2"/>
+            <path d="M108 66 C116 68, 122 64, 124 58 C116 58, 111 60, 108 66 Z" fill="rgba(250,244,232,0.28)" stroke="#FAF4E8" stroke-width="0.9"/>
+        </svg>
+    </div>
+
+    <!-- THANH MENU -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-brand">
+            <span class="brand-monogram" aria-hidden="true">PT</span>
+            <span class="brand-main">Phương Thảo</span>
+            <span class="brand-sub">ULIS • 26K2</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Giới thiệu</a></li>
+            <li><a href="#hobbies">Sở thích</a></li>
+            <li><a href="#focus">Định hướng</a></li>
+            <li><a href="#diary">Nhật ký 6 tuần</a></li>
+            <li><a href="#files">Tủ báo cáo</a></li>
+            <li><a href="#conclusion">Lời kết</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <!-- HERO SECTION: TRANG SÁCH MỞ -->
+        <section id="hero" class="hero-book fade-up">
+            <div class="lace-trim" aria-hidden="true"></div>
+            <div class="hero-grid">
+
+                <!-- Cột trái: Chân dung vòm viền ren -->
+                <div class="portrait-page">
+                    <div class="portrait-frame-wrap" id="portraitTilt">
+
+                        <svg class="portrait-butterfly" id="butterflyAccent" viewBox="0 0 80 62" fill="none" xmlns="http://www.w3.org/2000/svg" title="Nhấn thử xem!">
+                            <path d="M40 32 C26 8, 6 12, 9 30 C12 44, 28 43, 40 34 Z" fill="#FFFDF8" stroke="#35261C" stroke-width="1.3"/>
+                            <path d="M40 34 C25 39, 15 51, 23 56 C32 60, 39 46, 40 36 Z" fill="#E5ECE3" stroke="#2E4A37" stroke-width="1.2"/>
+                            <path d="M40 32 C54 8, 74 12, 71 30 C68 44, 52 43, 40 34 Z" fill="#FFFDF8" stroke="#35261C" stroke-width="1.3"/>
+                            <path d="M40 34 C55 39, 65 51, 57 56 C48 60, 41 46, 40 36 Z" fill="#E5ECE3" stroke="#2E4A37" stroke-width="1.2"/>
+                            <line x1="40" y1="20" x2="40" y2="48" stroke="#20160F" stroke-width="1.8" stroke-linecap="round"/>
+                            <circle cx="40" cy="19" r="2" fill="#20160F"/>
+                        </svg>
+
+                        <div class="lace-mat">
+                            <div class="avatar-frame" id="avatarFrame" title="Nhấn vào ảnh để thả hoa &amp; nốt nhạc">
+                                <img src="avatar.jpg" alt="Đàm Phương Thảo bên phím đàn piano – sinh viên Ngôn ngữ và Văn hóa Hàn Quốc ULIS">
+                                <span class="portrait-hint">♫ Nhấn để thả hoa trắng</span>
+                            </div>
+                        </div>
+
+                        <svg class="portrait-sprig" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M12 86 C30 62, 48 44, 78 18" stroke="#2E4A37" stroke-width="1.6" stroke-linecap="round"/>
+                            <path d="M30 66 C16 62, 10 50, 14 40 C26 44, 32 54, 30 66 Z" fill="#C6D5C4" stroke="#2E4A37" stroke-width="1"/>
+                            <path d="M44 54 C58 56, 68 48, 72 36 C58 36, 48 42, 44 54 Z" fill="#DAE4D8" stroke="#2E4A37" stroke-width="1"/>
+                            <circle cx="76" cy="20" r="7" fill="#FFFDF8" stroke="#73532B" stroke-width="1"/>
+                            <circle cx="67" cy="24" r="6" fill="#FFFDF8" stroke="#73532B" stroke-width="1"/>
+                            <circle cx="72" cy="12" r="5.5" fill="#FFFDF8" stroke="#73532B" stroke-width="1"/>
+                            <circle cx="73" cy="19" r="2.6" fill="#B18B50"/>
+                            <circle cx="48" cy="36" r="4.5" fill="#FFFDF8" stroke="#73532B" stroke-width="0.9"/>
+                            <circle cx="48" cy="36" r="1.5" fill="#B18B50"/>
+                        </svg>
+                    </div>
+
+                    <div class="portrait-caption">
+                        <span class="folio-label">Hồ sơ cá nhân</span>
+                        <h1>Đàm Phương Thảo</h1>
+                        <p class="major-line">Ngôn ngữ và Văn hóa Hàn Quốc</p>
+                        <ul class="portrait-meta">
+                            <li><strong>Trường</strong><span>ĐH Ngoại ngữ – ĐHQGHN (ULIS)</span></li>
+                            <li><strong>MSV</strong><span>26042344</span></li>
+                            <li><strong>Lớp</strong><span>26K2 • QHF13</span></li>
+                            <li><strong>Học phần</strong><span>Nhập môn Công nghệ số &amp; AI</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Giới thiệu cá nhân nổi bật -->
+                <div class="editorial-page">
+                    <svg class="corner-flourish" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M12 12 H68 V68" stroke="#73532B" stroke-width="1.1"/>
+                        <path d="M22 12 C34 26, 54 46, 68 58" stroke="#2E4A37" stroke-width="1" stroke-dasharray="3 4"/>
+                        <circle cx="52" cy="28" r="4" fill="#FFFDF8" stroke="#73532B" stroke-width="1"/>
+                        <circle cx="62" cy="38" r="3" fill="#DAE4D8" stroke="#2E4A37" stroke-width="0.9"/>
+                    </svg>
+
+                    <span class="chapter-kicker">Lời mở đầu • Portfolio 2026</span>
+                    <h2>Xin chào, mình là <br><em>Đàm Phương Thảo</em></h2>
+
+                    <div class="typing-line" aria-live="polite">
+                        <span>♪</span>
+                        <span id="typingText"></span>
+                        <span class="typing-cursor" aria-hidden="true"></span>
+                    </div>
+
+                    <p class="intro-lead drop-cap">Mình yêu thích khám phá những điều đẹp đẽ trong cuộc sống, từ những giai điệu âm nhạc, thước phim giàu cảm xúc cho đến những khoảnh khắc bình dị qua ống kính máy ảnh. Ngoài giờ học, mình thường tìm về bên phím đàn piano, những trang sách hay điệu múa để giữ lại khoảng lặng nhẹ nhàng cho riêng mình.</p>
+                    <p class="intro-lead">Hiện tại, mình là sinh viên lớp 26K2 (QHF13), ngành Ngôn ngữ và Văn hóa Hàn Quốc tại Trường Đại học Ngoại ngữ – ĐHQGHN (ULIS). Mình mong muốn hiểu sâu hơn về văn hóa, con người Hàn Quốc và từng bước tìm thấy lối đi riêng giữa giảng dạy, nghiên cứu và tri thức.</p>
+
+                    <blockquote class="major-quote">
+                        <span class="quote-tag">Vì sao mình chọn ngành học này</span>
+                        <p>“Mình đến với Ngôn ngữ và Văn hóa Hàn Quốc từ tình yêu dành cho những bộ phim, giai điệu và sự tò mò về một nền văn hóa mới. Mình muốn nhìn xa hơn những gì xuất hiện trên màn ảnh, để hiểu về con người, lịch sử và những giá trị ẩn sau từng nét văn hóa. Với mình, học một ngôn ngữ cũng là bắt đầu một hành trình thấu hiểu thế giới.”</p>
+                    </blockquote>
+
+                    <div class="journal-stats">
+                        <div class="j-stat">
+                            <span class="val" data-count="6">0</span>
+                            <span class="lbl">Báo cáo thực hành</span>
+                        </div>
+                        <div class="j-stat">
+                            <span class="val" data-count="6">0</span>
+                            <span class="lbl">Sở thích gắn bó</span>
+                        </div>
+                        <div class="j-stat">
+                            <span class="val">ULIS</span>
+                            <span class="lbl">26K2 • QHF13</span>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <a href="#diary" class="btn-moss">Đọc nhật ký 6 tuần</a>
+                        <a href="#hobbies" class="btn-linen">Khám phá góc sở thích</a>
+                    </div>
+
+                    <div class="hero-seal" id="heroSeal" title="Nhấn nhẹ dấu sáp">
+                        <span>ULIS</span>
+                        <strong>26K2</strong>
+                        <span>2026</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lace-trim flip" aria-hidden="true"></div>
+        </section>
+
+        <!-- KHU VỰC SỞ THÍCH & MINH HỌA TƯƠNG TÁC RIÊNG CHO TỪNG MỤC -->
+        <section id="hobbies" class="fade-up">
+            <div class="section-head">
+                <span class="sec-kicker">Nét riêng của mình</span>
+                <h3>Sở Thích &amp; Niềm Yêu Thích</h3>
+                <p>Những điều nhỏ bé nuôi dưỡng cảm xúc và đồng hành cùng mình trên hành trình học ngoại ngữ.</p>
+                <div class="floral-divider" aria-hidden="true">
+                    <svg width="26" height="16" viewBox="0 0 26 16" fill="none">
+                        <path d="M2 12 C6 4, 20 4, 24 12" stroke="#FAF4E8" stroke-width="1.1"/>
+                        <circle cx="13" cy="8" r="2.7" fill="#E5CFA2"/>
+                        <circle cx="6.5" cy="10" r="1.6" fill="#FAF4E8"/>
+                        <circle cx="19.5" cy="10" r="1.6" fill="#FAF4E8"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="hobbies-panel">
+                <div class="lace-trim" aria-hidden="true"></div>
+                <div class="hobbies-inner">
+                    <div class="hobby-list" role="tablist" aria-label="Danh sách sở thích">
+                        <button type="button" class="hobby-item active" role="tab" aria-selected="true"
+                                data-scene="piano"
+                                data-title="Âm nhạc &amp; Piano"
+                                data-text="Mình tìm thấy sự bình yên trong những giai điệu và niềm vui giản dị khi được tự tay lướt trên phím đàn piano sau những buổi học dài."
+                                data-tags="Piano cổ điển,Giai điệu êm dịu,Thư giãn">
+                            <span class="hobby-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9 18V5l12-2v13"/>
+                                    <circle cx="6" cy="18" r="3"/>
+                                    <circle cx="18" cy="16" r="3"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>Chơi piano &amp; nghe nhạc</h4>
+                                <p>Khoảng lặng yêu thích nhất để cân bằng lại cảm xúc sau giờ lên lớp.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="hobby-item" role="tab" aria-selected="false"
+                                data-scene="film"
+                                data-title="Phim ảnh &amp; Văn hóa Hàn"
+                                data-text="Những bộ phim và bản nhạc Hàn Quốc gợi nhiều cảm xúc, đồng thời thôi thúc mình tìm hiểu sâu hơn về ngôn ngữ, lối sống và con người đằng sau màn ảnh."
+                                data-tags="K-Drama,Làn sóng Hallyu,Ngôn ngữ đời sống">
+                            <span class="hobby-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <line x1="7" y1="4" x2="7" y2="20"/>
+                                    <line x1="17" y1="4" x2="17" y2="20"/>
+                                    <line x1="2" y1="12" x2="22" y2="12"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>Xem phim</h4>
+                                <p>Gieo cảm hứng đầu tiên đưa mình đến với ngành Ngôn ngữ và Văn hóa Hàn Quốc.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="hobby-item" role="tab" aria-selected="false"
+                                data-scene="camera"
+                                data-title="Nhiếp ảnh đời thường"
+                                data-text="Mình thích lưu giữ những khoảnh khắc bình dị quanh mình qua ống kính máy ảnh, bởi đôi khi vẻ đẹp lớn nhất lại nằm trong những điều giản đơn nhất."
+                                data-tags="Ánh sáng tự nhiên,Khoảnh khắc bình dị,Lưu niệm">
+                            <span class="hobby-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                    <circle cx="12" cy="13" r="4"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>Chụp ảnh</h4>
+                                <p>Ghi lại màu nắng, nhành hoa và những ngày thường đáng nhớ.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="hobby-item" role="tab" aria-selected="false"
+                                data-scene="dance"
+                                data-title="Múa &amp; Chuyển động"
+                                data-text="Múa giúp mình lắng nghe nhịp điệu cơ thể và diễn đạt cảm xúc không cần lời, nối liền tình yêu âm nhạc với nét mềm mại của nghệ thuật biểu diễn."
+                                data-tags="Nhịp điệu,Biểu cảm,Uyển chuyển">
+                            <span class="hobby-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12.5" cy="4.2" r="2"/>
+                                    <path d="M12.2 6.8 C10.4 7.6, 8.2 7.2, 6.2 5.4"/>
+                                    <path d="M12.4 7.2 C14.6 7.8, 16.5 9.2, 18.6 8.2"/>
+                                    <path d="M12.3 7.2 L11.5 11.4"/>
+                                    <path d="M11.5 11.4 L7.6 15.8 C10.4 16.6, 13.8 16.4, 16.6 15.2 Z"/>
+                                    <path d="M10.4 16.2 L8.8 21"/>
+                                    <path d="M13.5 16.1 L15.4 20.6"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>Múa</h4>
+                                <p>Cách để kể lại một giai điệu bằng sự uyển chuyển và cảm xúc.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="hobby-item" role="tab" aria-selected="false"
+                                data-scene="book"
+                                data-title="Đọc sách &amp; Chiêm nghiệm"
+                                data-text="Mỗi trang sách mở ra một góc nhìn mới về văn hóa, lịch sử và thế giới nội tâm — hành trang lặng lẽ cho mục tiêu nghiên cứu và giảng dạy của mình."
+                                data-tags="Văn hóa – Lịch sử,Ghi chép,Đọc chậm">
+                            <span class="hobby-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>Đọc sách</h4>
+                                <p>Nuôi dưỡng vốn từ, chiều sâu tư duy và sự điềm tĩnh mỗi ngày.</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="hobby-spotlight">
+                        <span class="sp-kicker">Ghi chú cá nhân</span>
+                        <h4 id="spTitle">Âm nhạc &amp; Piano</h4>
+                        <p class="sp-text" id="spText">Mình tìm thấy sự bình yên trong những giai điệu và niềm vui giản dị khi được tự tay lướt trên phím đàn piano sau những buổi học dài.</p>
+                        <div class="hobby-tags" id="spTags">
+                            <span class="tag-linen">Piano cổ điển</span>
+                            <span class="tag-linen">Giai điệu êm dịu</span>
+                            <span class="tag-linen">Thư giãn</span>
+                        </div>
+
+                        <!-- 5 KHUNG MINH HỌA TƯƠNG TÁC RIÊNG BIỆT ĐỔI THEO SỞ THÍCH -->
+                        <div class="hobby-scene-wrap">
+
+                            <!-- 1. Đàn piano mini (Chơi piano & nghe nhạc) -->
+                            <div class="hobby-scene active" id="scene-piano">
+                                <div class="scene-frame" aria-label="Đàn piano nhỏ tương tác">
+                                    <div class="scene-header">
+                                        <span>♪ Chạm phím đàn</span>
+                                        <button type="button" class="scene-action-btn" id="playMelodyBtn">Nghe 1 đoạn nhạc</button>
+                                    </div>
+                                    <div class="piano-keys" id="pianoKeys">
+                                        <button type="button" class="white-key" data-freq="261.63" aria-label="Nốt Đô">Do</button>
+                                        <button type="button" class="white-key" data-freq="293.66" aria-label="Nốt Rê">Re</button>
+                                        <button type="button" class="white-key" data-freq="329.63" aria-label="Nốt Mi">Mi</button>
+                                        <button type="button" class="white-key" data-freq="349.23" aria-label="Nốt Fa">Fa</button>
+                                        <button type="button" class="white-key" data-freq="392.00" aria-label="Nốt Sol">Sol</button>
+                                        <button type="button" class="white-key" data-freq="440.00" aria-label="Nốt La">La</button>
+                                        <button type="button" class="white-key" data-freq="493.88" aria-label="Nốt Si">Si</button>
+                                        <button type="button" class="black-key" data-freq="277.18" style="left: 10.0%;" aria-label="Đô thăng"></button>
+                                        <button type="button" class="black-key" data-freq="311.13" style="left: 24.3%;" aria-label="Rê thăng"></button>
+                                        <button type="button" class="black-key" data-freq="369.99" style="left: 52.9%;" aria-label="Fa thăng"></button>
+                                        <button type="button" class="black-key" data-freq="415.30" style="left: 67.2%;" aria-label="Sol thăng"></button>
+                                        <button type="button" class="black-key" data-freq="466.16" style="left: 81.5%;" aria-label="La thăng"></button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2. Cuộn phim cổ điển (Xem phim) -->
+                            <div class="hobby-scene" id="scene-film">
+                                <div class="scene-frame" aria-label="Minh họa cuộn phim cổ điển">
+                                    <div class="scene-header">
+                                        <span>▣ Cuộn phim 35mm</span>
+                                        <button type="button" class="scene-action-btn" id="rollFilmBtn">Quay cuộn phim</button>
+                                    </div>
+                                    <div class="scene-art" id="filmArt">
+                                        <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <polygon class="film-glow" points="210,74 360,12 360,138" fill="rgba(229,207,162,0.34)"/>
+                                            <path d="M18 118 Q105 96 196 118 T348 110 L348 134 Q276 144 196 134 T18 136 Z" fill="#2B1F17"/>
+                                            <rect x="44" y="114" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="76" y="109" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="108" y="107" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="140" y="110" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="172" y="116" width="22" height="12" rx="1.5" fill="#E5ECE3" opacity="0.90"/>
+                                            <rect x="204" y="121" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="236" y="122" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="268" y="119" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <rect x="300" y="115" width="22" height="12" rx="1.5" fill="#F6EFE2" opacity="0.88"/>
+                                            <g class="reel-spin">
+                                                <circle cx="132" cy="64" r="42" fill="#2E4A37" stroke="#20160F" stroke-width="2.2"/>
+                                                <circle cx="132" cy="64" r="35" fill="none" stroke="#E5CFA2" stroke-width="1.4" stroke-dasharray="4 4"/>
+                                                <circle cx="132" cy="40" r="8" fill="#FBF6EC"/>
+                                                <circle cx="155" cy="56" r="8" fill="#FBF6EC"/>
+                                                <circle cx="146" cy="83" r="8" fill="#FBF6EC"/>
+                                                <circle cx="118" cy="83" r="8" fill="#FBF6EC"/>
+                                                <circle cx="109" cy="56" r="8" fill="#FBF6EC"/>
+                                                <circle cx="132" cy="64" r="9" fill="#E5CFA2" stroke="#20160F" stroke-width="1.6"/>
+                                                <circle cx="132" cy="64" r="3" fill="#20160F"/>
+                                            </g>
+                                            <g class="reel-spin">
+                                                <circle cx="222" cy="70" r="30" fill="#3C2A1E" stroke="#20160F" stroke-width="2"/>
+                                                <circle cx="222" cy="52" r="5.6" fill="#FBF6EC"/>
+                                                <circle cx="239" cy="64" r="5.6" fill="#FBF6EC"/>
+                                                <circle cx="233" cy="84" r="5.6" fill="#FBF6EC"/>
+                                                <circle cx="211" cy="84" r="5.6" fill="#FBF6EC"/>
+                                                <circle cx="205" cy="64" r="5.6" fill="#FBF6EC"/>
+                                                <circle cx="222" cy="70" r="7" fill="#E5CFA2" stroke="#20160F" stroke-width="1.4"/>
+                                                <circle cx="222" cy="70" r="2.2" fill="#20160F"/>
+                                            </g>
+                                            <path d="M168 42 Q196 42 214 44" stroke="#20160F" stroke-width="2"/>
+                                            <path d="M40 42 C52 28, 68 24, 80 28" stroke="#2E4A37" stroke-width="1.2" stroke-linecap="round"/>
+                                            <path d="M52 33 C50 22, 58 16, 66 20 C62 28, 56 32, 52 33 Z" fill="#C9D8C7" stroke="#2E4A37" stroke-width="0.9"/>
+                                            <circle cx="300" cy="42" r="2.5" fill="#73532B" opacity="0.6"/>
+                                            <circle cx="316" cy="58" r="1.8" fill="#2E4A37" opacity="0.55"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. Máy ảnh phim cổ điển (Chụp ảnh) -->
+                            <div class="hobby-scene" id="scene-camera">
+                                <div class="scene-frame" aria-label="Minh họa máy ảnh phim cổ điển">
+                                    <div class="scene-header">
+                                        <span>◉ Máy ảnh phim</span>
+                                        <button type="button" class="scene-action-btn" id="snapPhotoBtn">Chụp thử 1 kiểu</button>
+                                    </div>
+                                    <div class="scene-art" id="cameraArt">
+                                        <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <path d="M62 74 C76 28, 108 18, 134 38" stroke="#73532B" stroke-width="1.8" stroke-dasharray="3 3"/>
+                                            <path d="M294 78 C278 28, 248 20, 224 38" stroke="#73532B" stroke-width="1.8" stroke-dasharray="3 3"/>
+                                            <ellipse cx="172" cy="126" rx="78" ry="8" fill="rgba(32,22,15,0.14)"/>
+                                            <rect x="128" y="34" width="38" height="16" rx="4" fill="#35261C"/>
+                                            <rect x="188" y="37" width="18" height="10" rx="3" fill="#B18B50" stroke="#20160F" stroke-width="1.2"/>
+                                            <rect x="108" y="42" width="14" height="6" rx="2" fill="#2E4A37"/>
+                                            <rect x="96" y="47" width="152" height="76" rx="12" fill="#2E4A37" stroke="#20160F" stroke-width="2"/>
+                                            <path d="M97 59 C97 52, 102 48, 108 48 L236 48 C242 48, 247 52, 247 59 L247 68 L97 68 Z" fill="#EFE4CE" stroke="#20160F" stroke-width="1.6"/>
+                                            <rect x="114" y="53" width="22" height="10" rx="3" fill="#35261C"/>
+                                            <rect x="208" y="53" width="24" height="10" rx="3" fill="#FFFDF8" stroke="#73532B" stroke-width="1.2"/>
+                                            <circle cx="220" cy="58" r="2.2" fill="#E5CFA2"/>
+                                            <circle cx="172" cy="87" r="30" fill="#EFE4CE" stroke="#20160F" stroke-width="2"/>
+                                            <circle cx="172" cy="87" r="24" fill="#2C2018" stroke="#73532B" stroke-width="1.4"/>
+                                            <circle cx="172" cy="87" r="16" fill="#1F3426"/>
+                                            <circle cx="172" cy="87" r="9" fill="#0F1812"/>
+                                            <circle cx="166" cy="80" r="3.8" fill="#FAF5EA" opacity="0.72"/>
+                                            <circle cx="178" cy="94" r="1.8" fill="#E5CFA2" opacity="0.58"/>
+                                            <path d="M54 114 C64 96, 68 82, 72 64" stroke="#2E4A37" stroke-width="1.3"/>
+                                            <circle cx="72" cy="64" r="4.5" fill="#FFFDF8" stroke="#73532B" stroke-width="0.9"/>
+                                            <circle cx="72" cy="64" r="1.6" fill="#B18B50"/>
+                                            <path d="M62 96 C50 92, 46 82, 52 74 C60 80, 64 88, 62 96 Z" fill="#C9D8C7" stroke="#2E4A37" stroke-width="0.9"/>
+                                        </svg>
+                                        <div class="polaroid-mini" aria-hidden="true">
+                                            <svg viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                                                <rect width="46" height="46" fill="#2E4A37"/>
+                                                <circle cx="23" cy="20" r="9" fill="#FBF6EC" opacity="0.88"/>
+                                                <circle cx="23" cy="20" r="3.2" fill="#B18B50"/>
+                                                <path d="M8 40 Q23 28 38 40" fill="#4B6A55"/>
+                                            </svg>
+                                        </div>
+                                        <div class="camera-flash" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 4. Vũ công duyên dáng (Múa) -->
+                            <div class="hobby-scene" id="scene-dance">
+                                <div class="scene-frame" aria-label="Minh họa vũ công múa cổ điển">
+                                    <div class="scene-header">
+                                        <span>❦ Dáng múa mềm mại</span>
+                                        <button type="button" class="scene-action-btn" id="twirlBtn">Xoay nhịp múa</button>
+                                    </div>
+                                    <div class="scene-art" id="danceArt">
+                                        <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <path d="M126 122 C96 92, 98 42, 146 20" stroke="#2E4A37" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.65"/>
+                                            <path d="M234 122 C264 92, 262 42, 214 20" stroke="#2E4A37" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.65"/>
+                                            <ellipse cx="180" cy="134" rx="56" ry="7" fill="rgba(46,74,55,0.16)"/>
+                                            <path d="M76 58 V38 L92 33 V52" stroke="#73532B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+                                            <ellipse cx="73" cy="59" rx="3.8" ry="2.8" fill="#73532B" opacity="0.72"/>
+                                            <ellipse cx="89" cy="53" rx="3.8" ry="2.8" fill="#73532B" opacity="0.72"/>
+                                            <circle cx="272" cy="48" r="3" fill="#FFFDF8" stroke="#73532B" stroke-width="1"/>
+                                            <circle cx="288" cy="72" r="2.2" fill="#2E4A37" opacity="0.5"/>
+                                            <path d="M276 82 Q294 64 310 78" stroke="#2E4A37" stroke-width="1.1" opacity="0.55"/>
+                                            <g class="dancer-figure">
+                                                <path d="M136 42 C116 58, 120 96, 150 94" stroke="#73532B" stroke-width="1.3" opacity="0.58"/>
+                                                <path d="M224 46 C244 64, 238 100, 210 92" stroke="#73532B" stroke-width="1.3" opacity="0.58"/>
+                                                <circle cx="184" cy="24" r="3.4" fill="#20160F"/>
+                                                <circle cx="180" cy="30" r="7.2" fill="#20160F"/>
+                                                <path d="M177 40 C162 34, 146 34, 134 44" stroke="#35261C" stroke-width="3.2" stroke-linecap="round"/>
+                                                <path d="M183 41 C200 32, 214 34, 226 48" stroke="#35261C" stroke-width="3.2" stroke-linecap="round"/>
+                                                <path d="M174 41 L186 41 L183 68 L175 68 Z" fill="#2E4A37" stroke="#20160F" stroke-width="1"/>
+                                                <path d="M175 67 C158 76, 136 86, 128 96 C152 104, 206 105, 232 93 C220 82, 200 74, 183 67 Z" fill="#FFFDF8" stroke="#2E4A37" stroke-width="1.4"/>
+                                                <path d="M175 69 C162 80, 148 92, 142 99 C162 102, 198 102, 218 96 C208 86, 194 76, 183 69 Z" fill="#DDE7DC" opacity="0.72"/>
+                                                <path d="M135 95 Q180 107 225 94" stroke="#73532B" stroke-width="1" stroke-dasharray="2 3"/>
+                                                <path d="M174 100 L166 132" stroke="#35261C" stroke-width="3" stroke-linecap="round"/>
+                                                <path d="M185 100 L202 126" stroke="#35261C" stroke-width="3" stroke-linecap="round"/>
+                                                <path d="M161 132 L169 133" stroke="#2E4A37" stroke-width="3.2" stroke-linecap="round"/>
+                                                <path d="M200 126 L208 128" stroke="#2E4A37" stroke-width="3.2" stroke-linecap="round"/>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 5. Quyển sách mở cổ điển (Đọc sách) -->
+                            <div class="hobby-scene" id="scene-book">
+                                <div class="scene-frame" aria-label="Minh họa quyển sách mở cổ điển">
+                                    <div class="scene-header">
+                                        <span>❧ Trang sách mở</span>
+                                        <button type="button" class="scene-action-btn" id="flipBookBtn">Lật trang sách</button>
+                                    </div>
+                                    <div class="scene-art" id="bookArt">
+                                        <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <ellipse cx="180" cy="76" rx="135" ry="58" fill="rgba(229,207,162,0.22)"/>
+                                            <ellipse cx="180" cy="126" rx="124" ry="9" fill="rgba(32,22,15,0.16)"/>
+                                            <path d="M62 114 C106 106, 152 108, 180 116 C208 108, 254 106, 298 114 L290 44 C248 36, 206 38, 180 46 C154 38, 112 36, 70 44 Z" fill="#2E4A37" stroke="#20160F" stroke-width="1.8"/>
+                                            <path d="M72 108 C110 98, 150 99, 180 110 L180 42 C150 31, 112 30, 78 38 Z" fill="#FFFDF8" stroke="#73532B" stroke-width="1.2"/>
+                                            <path d="M288 108 C250 98, 210 99, 180 110 L180 42 C210 31, 248 30, 282 38 Z" fill="#FAF4E8" stroke="#73532B" stroke-width="1.2"/>
+                                            <line x1="180" y1="42" x2="180" y2="112" stroke="#73532B" stroke-width="1.5"/>
+                                            <path d="M92 52 Q128 46 164 54" stroke="#4A392E" stroke-opacity="0.52" stroke-width="1.1"/>
+                                            <path d="M90 64 Q126 58 164 66" stroke="#4A392E" stroke-opacity="0.46" stroke-width="1"/>
+                                            <path d="M88 76 Q124 70 162 78" stroke="#4A392E" stroke-opacity="0.46" stroke-width="1"/>
+                                            <path d="M86 88 Q122 82 146 88" stroke="#4A392E" stroke-opacity="0.42" stroke-width="1"/>
+                                            <path d="M196 54 Q232 46 266 52" stroke="#4A392E" stroke-opacity="0.52" stroke-width="1.1"/>
+                                            <path d="M196 66 Q234 58 268 64" stroke="#4A392E" stroke-opacity="0.46" stroke-width="1"/>
+                                            <path d="M198 78 Q236 70 270 76" stroke="#4A392E" stroke-opacity="0.46" stroke-width="1"/>
+                                            <path d="M180 42 L180 128 L188 122 L196 130 L196 42" fill="#8D5550" opacity="0.88"/>
+                                            <path d="M236 96 C244 88, 254 84, 264 82" stroke="#2E4A37" stroke-width="1.2"/>
+                                            <circle cx="264" cy="82" r="4.5" fill="#FFFDF8" stroke="#73532B" stroke-width="0.9"/>
+                                            <circle cx="264" cy="82" r="1.5" fill="#B18B50"/>
+                                            <path d="M248 89 C244 80, 252 76, 256 82 Z" fill="#C9D8C7" stroke="#2E4A37" stroke-width="0.8"/>
+                                            <path class="book-flip-leaf" d="M180 42 C210 31, 248 30, 282 38 L288 108 C250 98, 210 99, 180 110 Z" fill="#FFFDF8" stroke="#73532B" stroke-width="1.2"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="lace-trim flip" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <!-- ĐỊNH HƯỚNG TƯƠNG LAI -->
+        <section id="focus" class="fade-up">
+            <div class="section-head">
+                <span class="sec-kicker">Con đường phía trước</span>
+                <h3>Định Hướng Cá Nhân</h3>
+                <p>Chậm rãi bồi đắp kiến thức, từng bước tìm vị trí phù hợp giữa giảng dạy, nghiên cứu và tri thức.</p>
+                <div class="floral-divider" aria-hidden="true">
+                    <svg width="26" height="16" viewBox="0 0 26 16" fill="none">
+                        <path d="M2 12 C6 4, 20 4, 24 12" stroke="#FAF4E8" stroke-width="1.1"/>
+                        <circle cx="13" cy="8" r="2.7" fill="#E5CFA2"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="focus-grid">
+                <div class="focus-card">
+                    <div class="roman-num">I.</div>
+                    <h4>Giảng dạy</h4>
+                    <p>Mong muốn được chia sẻ tri thức, truyền cảm hứng và kết nối mọi người thông qua ngôn ngữ và văn hóa Hàn Quốc một cách gần gũi, dễ hiểu.</p>
+                </div>
+                <div class="focus-card">
+                    <div class="roman-num">II.</div>
+                    <h4>Nghiên cứu văn hóa</h4>
+                    <p>Tìm hiểu sâu hơn về lịch sử, đời sống xã hội và những giá trị làm nên bản sắc Hàn Quốc, đặt nền móng bằng việc đọc và kiểm chứng tài liệu học thuật uy tín.</p>
+                </div>
+                <div class="focus-card">
+                    <div class="roman-num">III.</div>
+                    <h4>Phát triển bản thân</h4>
+                    <p>Không ngừng học hỏi, trau dồi năng lực tiếng Hàn, ứng dụng công nghệ số và AI có trách nhiệm để tích lũy trải nghiệm và định hình con đường riêng.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NHẬT KÝ THỰC HÀNH 6 TUẦN -->
+        <section id="diary" class="fade-up">
+            <div class="section-head">
+                <span class="sec-kicker">Học phần Nhập môn Công nghệ số &amp; AI</span>
+                <h3>Nhật Ký Thực Hành 6 Tuần</h3>
+                <p>Nhấn vào từng thẻ để xem nội dung chính và mở trực tiếp tệp PDF báo cáo.</p>
+                <div class="floral-divider" aria-hidden="true">
+                    <svg width="26" height="16" viewBox="0 0 26 16" fill="none">
+                        <path d="M2 12 C6 4, 20 4, 24 12" stroke="#FAF4E8" stroke-width="1.1"/>
+                        <circle cx="13" cy="8" r="2.7" fill="#E5CFA2"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="diary-grid">
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w1')" onkeydown="handleKey(event, 'w1')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 1</span>
+                    </div>
+                    <h4>Quản lý tệp tin và thư mục cơ bản</h4>
+                    <p>Thực hành 12 bước trên File Explorer tại ổ D: tạo thư mục, đổi tên tệp, tạo thư mục con, sao chép, di chuyển, xóa tạm, xóa vĩnh viễn và khôi phục.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 1.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w2')" onkeydown="handleKey(event, 'w2')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 2</span>
+                    </div>
+                    <h4>Tìm kiếm &amp; đánh giá nguồn tham khảo</h4>
+                    <p>Tổng hợp và xếp hạng độ tin cậy cho 10 tài liệu về ảnh hưởng của Hallyu và phương pháp dạy tiếng Hàn đối với sinh viên Việt Nam.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 2.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w3')" onkeydown="handleKey(event, 'w3')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 3</span>
+                    </div>
+                    <h4>Thực hành viết prompt hiệu quả cho học tập</h4>
+                    <p>Thử nghiệm 3 cấp độ prompt trên Claude AI qua 3 tác vụ tiếng Hàn: tóm tắt bài đọc Hallyu, giải thích kính ngữ (높임법) và tạo 10 câu ôn tập TOPIK II.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 3.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w4')" onkeydown="handleKey(event, 'w4')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 4</span>
+                    </div>
+                    <h4>Hợp tác trực tuyến trong dự án nhóm</h4>
+                    <p>Làm nhóm trưởng điều phối dự án video về AI trong ngoại ngữ và giáo dục qua Google Sheets, Docs, Drive và Zalo cùng 3 bạn nhóm 26K2.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 4.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w5')" onkeydown="handleKey(event, 'w5')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 5</span>
+                    </div>
+                    <h4>AI tạo sinh cho bài thuyết trình Hallyu</h4>
+                    <p>Kết hợp Canva AI, Claude và Qwen hoàn thiện bộ 8 slide “Làn sóng Hallyu tại Việt Nam”, đánh giá chéo điểm mạnh – hạn chế và góc nhìn đạo đức.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 5.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+
+                <div class="week-card" role="button" tabindex="0" onclick="openModal('w6')" onkeydown="handleKey(event, 'w6')">
+                    <div class="week-top">
+                        <span class="week-label">Tuần 6</span>
+                    </div>
+                    <h4>Sử dụng AI có trách nhiệm trong học thuật</h4>
+                    <p>Rà soát chính sách của Bộ, ĐHQGHN, ULIS và ĐH Mở TP.HCM; viết bài luận về chatbot AI luyện nói kèm trải nghiệm thi IELTS và thiết kế infographic.</p>
+                    <div class="card-foot">
+                        <span class="card-file">BÀI TẬP 6.pdf</span>
+                        <button class="card-btn" type="button">Đọc tiếp →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TỦ BÁO CÁO PDF -->
+        <section id="files" class="files-panel fade-up">
+            <div class="lace-trim" aria-hidden="true"></div>
+            <div class="files-inner">
+                <div class="section-head on-paper" style="margin-bottom: 10px;">
+                    <span class="sec-kicker">Lưu trữ nguyên bản</span>
+                    <h3>Tủ Báo Cáo 6 Tuần</h3>
+                    <p>Nhấn vào từng thẻ để mở trực tiếp tệp PDF gốc trong thư mục.</p>
+                </div>
+                <div class="file-grid">
+                    <a href="BÀI TẬP 1.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 1</span>
+                        <span class="file-sub">Tệp tin &amp; thư mục</span>
+                        <span class="file-ext">BÀI TẬP 1.pdf ↗</span>
+                    </a>
+                    <a href="BÀI TẬP 2.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 2</span>
+                        <span class="file-sub">Đánh giá tài liệu Hallyu</span>
+                        <span class="file-ext">BÀI TẬP 2.pdf ↗</span>
+                    </a>
+                    <a href="BÀI TẬP 3.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 3</span>
+                        <span class="file-sub">Viết prompt tiếng Hàn</span>
+                        <span class="file-ext">BÀI TẬP 3.pdf ↗</span>
+                    </a>
+                    <a href="BÀI TẬP 4.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 4</span>
+                        <span class="file-sub">Hợp tác trực tuyến</span>
+                        <span class="file-ext">BÀI TẬP 4.pdf ↗</span>
+                    </a>
+                    <a href="BÀI TẬP 5.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 5</span>
+                        <span class="file-sub">Slide Làn sóng Hallyu</span>
+                        <span class="file-ext">BÀI TẬP 5.pdf ↗</span>
+                    </a>
+                    <a href="BÀI TẬP 6.pdf" class="file-link" target="_blank" rel="noopener">
+                        <span class="file-num">Bài tập 6</span>
+                        <span class="file-sub">AI có trách nhiệm</span>
+                        <span class="file-ext">BÀI TẬP 6.pdf ↗</span>
+                    </a>
+                </div>
+            </div>
+            <div class="lace-trim flip" aria-hidden="true"></div>
+        </section>
+
+        <!-- LỜI KẾT -->
+        <section id="conclusion" class="conclusion-card fade-up">
+            <div class="lace-trim" aria-hidden="true"></div>
+            <div class="conclusion-inner">
+                <span class="conclusion-tag">Lời kết</span>
+                <h2>Đôi dòng khép lại sáu tuần học</h2>
+                <p>Khép lại sáu bài thực hành, điều mình giữ lại nhiều nhất là thói quen làm việc có trật tự và thái độ thận trọng khi đứng trước thông tin. Từ việc sắp xếp gọn gàng từng tệp tin trên máy tính, kiểm tra độ tin cậy của tài liệu về Hallyu, rèn cách viết prompt rõ ràng cho tiếng Hàn, cho đến những buổi cả nhóm bám sát lịch quay dựng trên Google Docs, Google Sheets và Zalo, mỗi tuần đều mang lại một kỹ năng rất thiết thực cho việc học đại học.</p>
+                <p>Qua dự án slide về làn sóng Hallyu và bài suy ngẫm về việc dùng AI có trách nhiệm trong học thuật, mình càng hiểu rõ rằng công nghệ chỉ thật sự có ích khi người dùng giữ vai trò suy nghĩ, đối chiếu và chịu trách nhiệm với sản phẩm của mình. Bộ hồ sơ nhỏ này là một dấu mốc dịu dàng của năm đầu tại ULIS, nhắc mình tiếp tục học chậm mà chắc trên con đường mình đã chọn.</p>
+                <div class="sig-row">
+                    <span class="signature">Đàm Phương Thảo</span>
+                    <span class="wax-seal" id="footerSeal" title="Nhấn nhẹ dấu sáp">
+                        <span>ULIS</span>
+                        <strong>26042344</strong>
+                        <span>2026</span>
+                    </span>
+                </div>
+            </div>
+            <div class="lace-trim flip" aria-hidden="true"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span class="footer-orn" aria-hidden="true">❦ &nbsp; · &nbsp; ❦</span>
+        Đàm Phương Thảo (MSV: 26042344) • Lớp 26K2 (QHF13) • Ngôn ngữ và Văn hóa Hàn Quốc – Trường ĐH Ngoại ngữ, ĐHQGHN
+    </footer>
+
+    <!-- MODAL CHI TIẾT TỪNG TUẦN -->
+    <div id="weekModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <div class="lace-trim" aria-hidden="true"></div>
+            <div class="modal-content">
+                <button class="close-btn" type="button" aria-label="Đóng" onclick="closeModal()">✕</button>
+                <p id="modal-sub" class="modal-sub"></p>
+                <h3 id="modal-title" class="modal-title"></h3>
+                <p class="modal-meta">Đàm Phương Thảo • MSV: 26042344 • 26K2 – Ngôn ngữ và Văn hóa Hàn Quốc (ULIS)</p>
+                <div id="modal-body"></div>
+                <div class="modal-footer-row">
+                    <div class="modal-nav-group">
+                        <button type="button" class="modal-step-btn" id="modalPrevBtn">← Tuần trước</button>
+                        <button type="button" class="modal-step-btn" id="modalNextBtn">Tuần sau →</button>
+                    </div>
+                    <a id="modal-pdf-link" class="modal-pdf-btn" href="#" target="_blank" rel="noopener">Mở báo cáo PDF ↗</a>
+                </div>
+            </div>
+            <div class="lace-trim flip" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <script>
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // 1. Tạo cánh hoa trắng kem và lá nhạt bay khẽ trên nền xanh rêu sẫm
+        const petalLayer = document.getElementById('petalLayer');
+        if (petalLayer && !reduceMotion) {
+            const totalPetals = 16;
+            for (let i = 0; i < totalPetals; i++) {
+                const p = document.createElement('span');
+                p.className = 'petal' + (i % 4 === 0 ? ' leaf' : '');
+                const size = 8 + Math.random() * 9;
+                p.style.width = size + 'px';
+                p.style.height = (size * (i % 4 === 0 ? 1.35 : 0.78)) + 'px';
+                p.style.left = (Math.random() * 100) + '%';
+                p.style.setProperty('--drift-x', (40 + Math.random() * 110) * (i % 2 === 0 ? 1 : -0.7) + 'px');
+                p.style.setProperty('--spin', (220 + Math.random() * 260) + 'deg');
+                p.style.animationDuration = (13 + Math.random() * 12) + 's';
+                p.style.animationDelay = (-Math.random() * 22) + 's';
+                petalLayer.appendChild(p);
+            }
+        }
+
+        // 2. Thanh tiến độ đọc & bóng thanh điều hướng
+        const progressBar = document.getElementById('scrollProgress');
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrolled = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+            progressBar.style.width = scrolled + '%';
+            navbar.classList.toggle('scrolled', window.scrollY > 20);
+        }, { passive: true });
+
+        // 3. Cuộn mượt cho menu & nút điều hướng
+        document.querySelectorAll('.nav-links a, .actions a, .nav-brand').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href && href.startsWith('#')) {
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        window.scrollTo({
+                            top: target.offsetTop - 82,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // 4. Cập nhật mục menu đang xem
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const sections = document.querySelectorAll('main section[id]');
+        const navObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+                    });
+                }
+            });
+        }, { rootMargin: '-32% 0px -56% 0px' });
+        sections.forEach(sec => navObserver.observe(sec));
+
+        // 5. Hiệu ứng hiện dần từng mục & đếm số
+        let statsCounted = false;
+        function animateCounters() {
+            if (statsCounted) return;
+            statsCounted = true;
+            document.querySelectorAll('.j-stat .val[data-count]').forEach(el => {
+                const target = parseInt(el.getAttribute('data-count'), 10);
+                let current = 0;
+                const timer = setInterval(() => {
+                    current += 1;
+                    el.textContent = current;
+                    if (current >= target) clearInterval(timer);
+                }, 95);
+            });
+        }
+
+        const fadeObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    if (entry.target.id === 'hero') setTimeout(animateCounters, 300);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
+
+        // 6. Dòng chữ gõ chậm ở phần giới thiệu
+        const phrases = [
+            'Lắng nghe giai điệu từ phím đàn piano mỗi ngày',
+            'Tìm hiểu ngôn ngữ, phim ảnh và văn hóa Hàn Quốc',
+            'Lưu giữ những khoảnh khắc đời thường qua ống kính',
+            'Viết chậm, đọc sâu và học hỏi bằng sự chân thành'
+        ];
+        const typingEl = document.getElementById('typingText');
+        let pIndex = 0, cIndex = 0, deleting = false;
+        function typeLoop() {
+            const word = phrases[pIndex];
+            if (!deleting) {
+                typingEl.textContent = word.slice(0, cIndex + 1);
+                cIndex++;
+                if (cIndex === word.length) {
+                    deleting = true;
+                    setTimeout(typeLoop, 2200);
+                    return;
+                }
+                setTimeout(typeLoop, 48);
+            } else {
+                typingEl.textContent = word.slice(0, cIndex - 1);
+                cIndex--;
+                if (cIndex === 0) {
+                    deleting = false;
+                    pIndex = (pIndex + 1) % phrases.length;
+                    setTimeout(typeLoop, 380);
+                    return;
+                }
+                setTimeout(typeLoop, 22);
+            }
+        }
+        if (typingEl && !reduceMotion) {
+            typeLoop();
+        } else if (typingEl) {
+            typingEl.textContent = phrases[0];
+        }
+
+        // 7. Chuyển đổi mục sở thích & đổi minh họa tương ứng bên phải
+        const hobbyItems = document.querySelectorAll('.hobby-item');
+        const hobbyScenes = document.querySelectorAll('.hobby-scene');
+        const spTitle = document.getElementById('spTitle');
+        const spText = document.getElementById('spText');
+        const spTags = document.getElementById('spTags');
+
+        hobbyItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const sceneName = item.getAttribute('data-scene');
+
+                hobbyItems.forEach(b => {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-selected', 'false');
+                });
+                item.classList.add('active');
+                item.setAttribute('aria-selected', 'true');
+
+                hobbyScenes.forEach(sc => {
+                    sc.classList.toggle('active', sc.id === 'scene-' + sceneName);
+                });
+
+                spTitle.style.opacity = '0.25';
+                spText.style.opacity = '0.25';
+                setTimeout(() => {
+                    spTitle.textContent = item.getAttribute('data-title');
+                    spText.textContent = item.getAttribute('data-text');
+                    const tags = (item.getAttribute('data-tags') || '').split(',').filter(Boolean);
+                    spTags.innerHTML = '';
+                    tags.forEach(t => {
+                        const span = document.createElement('span');
+                        span.className = 'tag-linen';
+                        span.textContent = t.trim();
+                        spTags.appendChild(span);
+                    });
+                    spTitle.style.opacity = '1';
+                    spText.style.opacity = '1';
+                }, 140);
+            });
+        });
+
+        // 8. Đàn piano mini bằng Web Audio API
+        let audioCtx = null;
+        function ensureAudio() {
+            if (!audioCtx) {
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (AC) audioCtx = new AC();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+        }
+
+        function playTone(freq, duration = 1.05, keyEl = null) {
+            ensureAudio();
+            if (keyEl) {
+                keyEl.classList.add('pressed');
+                setTimeout(() => keyEl.classList.remove('pressed'), 210);
+            }
+            if (!audioCtx) return;
+            const now = audioCtx.currentTime;
+            const master = audioCtx.createGain();
+            master.gain.setValueAtTime(0.001, now);
+            master.gain.exponentialRampToValueAtTime(0.22, now + 0.018);
+            master.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+            const filter = audioCtx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(1600, now);
+            filter.frequency.exponentialRampToValueAtTime(520, now + duration);
+
+            const osc1 = audioCtx.createOscillator();
+            osc1.type = 'triangle';
+            osc1.frequency.setValueAtTime(freq, now);
+
+            const osc2 = audioCtx.createOscillator();
+            osc2.type = 'sine';
+            osc2.frequency.setValueAtTime(freq * 2, now);
+            const g2 = audioCtx.createGain();
+            g2.gain.setValueAtTime(0.08, now);
+
+            osc1.connect(filter);
+            osc2.connect(g2);
+            g2.connect(filter);
+            filter.connect(master);
+            master.connect(audioCtx.destination);
+
+            osc1.start(now);
+            osc2.start(now);
+            osc1.stop(now + duration + 0.05);
+            osc2.stop(now + duration + 0.05);
+        }
+
+        const keyEls = document.querySelectorAll('#pianoKeys button[data-freq]');
+        keyEls.forEach(btn => {
+            btn.addEventListener('click', () => {
+                playTone(parseFloat(btn.getAttribute('data-freq')), 1.1, btn);
+            });
+        });
+
+        const melodyBtn = document.getElementById('playMelodyBtn');
+        let melodyPlaying = false;
+        if (melodyBtn) {
+            melodyBtn.addEventListener('click', () => {
+                if (melodyPlaying) return;
+                melodyPlaying = true;
+                melodyBtn.textContent = 'Đang vang…';
+                const seq = [
+                    { f: 329.63, t: 0, d: 0.7 },
+                    { f: 392.00, t: 320, d: 0.7 },
+                    { f: 440.00, t: 640, d: 0.85 },
+                    { f: 392.00, t: 1020, d: 0.75 },
+                    { f: 329.63, t: 1360, d: 0.75 },
+                    { f: 293.66, t: 1700, d: 0.9 },
+                    { f: 261.63, t: 2120, d: 1.5 }
+                ];
+                seq.forEach(n => {
+                    setTimeout(() => {
+                        const match = Array.from(keyEls).find(el => Math.abs(parseFloat(el.dataset.freq) - n.f) < 1);
+                        playTone(n.f, n.d, match || null);
+                    }, n.t);
+                });
+                setTimeout(() => {
+                    melodyPlaying = false;
+                    melodyBtn.textContent = 'Nghe 1 đoạn nhạc';
+                }, 3100);
+            });
+        }
+
+        // Tương tác cho 4 khung minh họa: Cuộn phim, Máy ảnh, Vũ công, Sách
+        const rollFilmBtn = document.getElementById('rollFilmBtn');
+        const filmArt = document.getElementById('filmArt');
+        if (rollFilmBtn && filmArt) {
+            rollFilmBtn.addEventListener('click', () => {
+                const rolling = filmArt.classList.toggle('rolling');
+                rollFilmBtn.textContent = rolling ? 'Dừng cuộn phim' : 'Quay cuộn phim';
+            });
+        }
+
+        function playShutterSound() {
+            ensureAudio();
+            if (!audioCtx) return;
+            const now = audioCtx.currentTime;
+            const bufLen = audioCtx.sampleRate * 0.06;
+            const buf = audioCtx.createBuffer(1, bufLen, audioCtx.sampleRate);
+            const data = buf.getChannelData(0);
+            for (let i = 0; i < bufLen; i++) {
+                data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufLen * 0.25));
+            }
+            const src = audioCtx.createBufferSource();
+            src.buffer = buf;
+            const hp = audioCtx.createBiquadFilter();
+            hp.type = 'highpass';
+            hp.frequency.value = 1200;
+            const gain = audioCtx.createGain();
+            gain.gain.setValueAtTime(0.18, now);
+            src.connect(hp);
+            hp.connect(gain);
+            gain.connect(audioCtx.destination);
+            src.start(now);
+        }
+
+        const snapPhotoBtn = document.getElementById('snapPhotoBtn');
+        const cameraArt = document.getElementById('cameraArt');
+        if (snapPhotoBtn && cameraArt) {
+            snapPhotoBtn.addEventListener('click', () => {
+                playShutterSound();
+                cameraArt.classList.remove('flashing', 'photo-out');
+                void cameraArt.offsetWidth;
+                cameraArt.classList.add('flashing', 'photo-out');
+                snapPhotoBtn.textContent = 'Đã chụp xong';
+                setTimeout(() => {
+                    cameraArt.classList.remove('flashing');
+                    snapPhotoBtn.textContent = 'Chụp thử 1 kiểu';
+                }, 1400);
+            });
+        }
+
+        const twirlBtn = document.getElementById('twirlBtn');
+        const danceArt = document.getElementById('danceArt');
+        if (twirlBtn && danceArt) {
+            twirlBtn.addEventListener('click', () => {
+                danceArt.classList.remove('twirling');
+                void danceArt.offsetWidth;
+                danceArt.classList.add('twirling');
+                setTimeout(() => danceArt.classList.remove('twirling'), 1200);
+            });
+        }
+
+        const flipBookBtn = document.getElementById('flipBookBtn');
+        const bookArt = document.getElementById('bookArt');
+        if (flipBookBtn && bookArt) {
+            flipBookBtn.addEventListener('click', () => {
+                bookArt.classList.remove('flipping');
+                void bookArt.offsetWidth;
+                bookArt.classList.add('flipping');
+                setTimeout(() => bookArt.classList.remove('flipping'), 950);
+            });
+        }
+
+        // 9. Hiệu ứng nghiêng nhẹ 3D cho khung chân dung
+        const portraitTilt = document.getElementById('portraitTilt');
+        if (portraitTilt && window.matchMedia('(pointer: fine)').matches && !reduceMotion) {
+            portraitTilt.addEventListener('mousemove', (e) => {
+                const rect = portraitTilt.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                portraitTilt.style.transform = `perspective(950px) rotateX(${(-y * 6).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateY(-4px)`;
+            });
+            portraitTilt.addEventListener('mouseleave', () => {
+                portraitTilt.style.transform = '';
+            });
+        }
+
+        // 10. Parallax rất nhẹ cho họa tiết trắng kem ngoài nền
+        const parallaxItems = document.querySelectorAll('.botanical-bg[data-parallax]');
+        if (parallaxItems.length && window.matchMedia('(pointer: fine)').matches && !reduceMotion) {
+            window.addEventListener('mousemove', (e) => {
+                const cx = e.clientX / window.innerWidth - 0.5;
+                const cy = e.clientY / window.innerHeight - 0.5;
+                parallaxItems.forEach(el => {
+                    const strength = parseFloat(el.getAttribute('data-parallax')) || 14;
+                    el.style.transform = `translate3d(${(-cx * strength).toFixed(1)}px, ${(-cy * strength).toFixed(1)}px, 0)`;
+                });
+            }, { passive: true });
+        }
+
+        // 11. Thả hoa trắng & nốt nhạc khi nhấn vào ảnh hoặc dấu sáp
+        const burstSymbols = ['✿', '♪', '❀', '✧', '♫', '❦'];
+        function spawnBurst(x, y) {
+            for (let i = 0; i < 9; i++) {
+                const s = document.createElement('span');
+                s.className = 'burst-particle';
+                s.textContent = burstSymbols[i % burstSymbols.length];
+                s.style.color = i % 3 === 0 ? '#FAF5EA' : (i % 3 === 1 ? '#E5CFA2' : '#DCE7DC');
+                const angle = (Math.PI * 2 * i) / 9 + (Math.random() - 0.5) * 0.35;
+                const dist = 46 + Math.random() * 44;
+                s.style.left = x + 'px';
+                s.style.top = y + 'px';
+                s.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+                s.style.setProperty('--dy', Math.sin(angle) * dist - 14 + 'px');
+                document.body.appendChild(s);
+                setTimeout(() => s.remove(), 1100);
+            }
+        }
+        ['avatarFrame', 'butterflyAccent', 'heroSeal', 'footerSeal'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.addEventListener('click', (e) => spawnBurst(e.clientX, e.clientY));
+        });
+
+        // 12. Dữ liệu 6 tuần khớp chính xác với thứ tự mới: BÀI TẬP 1.pdf → BÀI TẬP 6.pdf
+        const weekOrder = ['w1', 'w2', 'w3', 'w4', 'w5', 'w6'];
+        const weeks = {
+            w1: {
+                sub: 'Tuần 1 • 17/10/2026',
+                title: 'Quản lý tệp tin và thư mục cơ bản',
+                pdf: 'BÀI TẬP 1.pdf',
+                notes: [
+                    'Thực hành 12 bước quản lý dữ liệu trên Windows 11 File Explorer tại thư mục D:\\ThucHanh_ĐÀM PHƯƠNG THẢO.',
+                    'Tạo tệp GhiChu.txt, đổi tên thành GhiChuQuanTrong.txt rồi khởi tạo thư mục con TaiLieu.',
+                    'Thực hiện sao chép (Ctrl + C / Ctrl + V) tệp GhiChuQuanTrong.txt và di chuyển (Ctrl + X / Ctrl + V) tệp DiChuyen.txt vào TaiLieu.',
+                    'Thực hành xóa tạm vào Recycle Bin, xóa vĩnh viễn bằng tổ hợp Shift + Delete và khôi phục (Restore) tệp đã xóa.'
+                ]
+            },
+            w2: {
+                sub: 'Tuần 2 • Tìm kiếm & đánh giá học thuật',
+                title: 'Tìm kiếm và đánh giá tài liệu tham khảo',
+                pdf: 'BÀI TẬP 2.pdf',
+                notes: [
+                    'Đề tài: Ảnh hưởng của làn sóng Hallyu và phương pháp giảng dạy đến việc học ngôn ngữ Hàn Quốc của sinh viên Việt Nam.',
+                    'Quy trình 4 bước: xác định từ khóa chuyên ngành, chọn cơ sở dữ liệu (VJOL, Tạp chí Nghiên cứu Nước ngoài ULIS – ĐHQGHN, Tạp chí Khoa học Xã hội Việt Nam, Ngôn ngữ & Đời sống, NXB ĐHQGHN), lọc 10 tài liệu và thẩm định.',
+                    'Đánh giá 10 nguồn (9 bài báo ISSN và 1 báo cáo Korea Foundation) theo 5 tiêu chí: Tác giả, Cơ quan xuất bản, Phương pháp nghiên cứu, Trích dẫn và Tính cập nhật (xếp hạng A đến A+).',
+                    'Rút ra 3 nhóm nhận định chính về động lực học tập từ Hallyu, nghiên cứu đối chiếu Hàn – Việt và chuẩn hóa năng lực biên phiên dịch.'
+                ]
+            },
+            w3: {
+                sub: 'Tuần 3 • Claude AI',
+                title: 'Thực hành viết prompt hiệu quả cho học tập',
+                pdf: 'BÀI TẬP 3.pdf',
+                notes: [
+                    'So sánh 3 cấp độ câu lệnh (Cơ bản, Cải tiến, Nâng cao dùng role prompting, chain-of-thought và few-shot) trên Claude AI.',
+                    'Tác vụ 1: Tóm tắt bài đọc học thuật tiếng Hàn về ảnh hưởng của Hallyu đến động lực học tập và trích bảng 8 thuật ngữ kèm câu gốc.',
+                    'Tác vụ 2: Giải thích hệ thống kính ngữ tiếng Hàn (높임법) qua tình huống đời thường, nêu 3 lỗi người Việt hay mắc và bài tập tự kiểm tra.',
+                    'Tác vụ 3: Tạo bảng so sánh và 10 câu hỏi ôn tập ngữ pháp nguyên nhân trình độ TOPIK II (-아/어서, -(으)니까, -는 바람에, -느라고), từ đó đúc kết 9 nguyên tắc viết prompt.'
+                ]
+            },
+            w4: {
+                sub: 'Tuần 4 • 09/11 – 16/11/2026',
+                title: 'Hợp tác trực tuyến trong dự án nhóm',
+                pdf: 'BÀI TẬP 4.pdf',
+                notes: [
+                    'Dự án video giữa kì: “Hành trình khám phá AI trong ngoại ngữ và giáo dục” của nhóm 4 thành viên lớp 26K2 – Ngôn ngữ Hàn (nhóm Zalo QHF13 Nhóm 33: Thảo, Thư, Thanh, Thuận).',
+                    'Đảm nhận vai trò nhóm trưởng, biên kịch và điều phối: lên ý tưởng, xây dựng khung kịch bản 9 cảnh trên Google Docs (“KỊCH BẢN”) kèm lời thoại cho ELSA Speak, Duolingo, ChatGPT/Gemini.',
+                    'Thiết lập đồng bộ 4 công cụ hợp tác: Google Sheets (bảng tiến độ 8 đầu việc), Google Docs (chỉnh sửa có lưu lịch sử phiên bản), Google Drive (thư mục lưu trữ quay dựng) và Zalo.',
+                    'Tổng kết bài học về sự đồng bộ kịch bản – quay dựng, quản lý hạn chót và lưu trữ tài nguyên tập trung.'
+                ]
+            },
+            w5: {
+                sub: 'Tuần 5 • AI tạo sinh & Thuyết trình',
+                title: 'Làn sóng Hallyu tại Việt Nam',
+                pdf: 'BÀI TẬP 5.pdf',
+                notes: [
+                    'Xây dựng bài thuyết trình 8 slide “Làn sóng Hallyu tại Việt Nam: Từ màn hình tivi đến chiếc điện thoại trong tay mình” dành cho học sinh, sinh viên.',
+                    'Phối hợp 3 công cụ AI: Canva AI dựng bản nháp 6 slide, Claude chấm 4 tiêu chí rồi mở rộng khung nội dung (lịch sử, tác động hai chiều, bản sắc Việt), và Qwen tạo hình minh họa.',
+                    'Tự biên tập, đối chiếu mốc sự kiện và phân tích 4 khía cạnh đạo đức: độ tin cậy, thiên kiến ngoại hình chuẩn idol, bản quyền hình ảnh và vai trò đóng góp cá nhân.',
+                    'Sản phẩm slide được đính kèm đường dẫn xem trực tiếp bên dưới.'
+                ],
+                extraLink: {
+                    label: 'Xem bài thuyết trình trên Canva ↗',
+                    url: 'https://canva.link/8ar144f0fj2fbbg'
+                }
+            },
+            w6: {
+                sub: 'Tuần 6 • Liêm chính học thuật & AI',
+                title: 'Sử dụng AI có trách nhiệm trong học thuật',
+                pdf: 'BÀI TẬP 6.pdf',
+                notes: [
+                    'Rà soát văn bản liên quan: Thông tư 49/2026/TT-BGDĐT, Luật Trí tuệ nhân tạo số 134/2025/QH15, Quyết định 3499/QĐ-ĐHQGHN, quy định đạo văn tại ULIS và so sánh với ĐH Mở TP.HCM.',
+                    'Thực hành cùng Claude viết bài luận “Chatbot AI có thật sự giúp sinh viên bớt sợ nói ngoại ngữ?”, đối chiếu lý thuyết gốc (Horwitz, Horwitz & Cope 1986; Krashen 1982) và bổ sung trải nghiệm luyện nói IELTS cá nhân.',
+                    'Phân tích 3 khía cạnh đạo đức: ranh giới hỗ trợ – gian lận, sở hữu trí tuệ – trích dẫn và tác động tới quá trình tự học.',
+                    'Xây dựng bộ 6 nguyên tắc cá nhân, khai báo minh bạch việc dùng AI và thiết kế infographic tóm tắt bằng Canva AI.'
+                ]
+            }
+        };
+
+        const modal = document.getElementById('weekModal');
+        const prevBtn = document.getElementById('modalPrevBtn');
+        const nextBtn = document.getElementById('modalNextBtn');
+        let currentKey = 'w1';
+
+        function openModal(key) {
+            const data = weeks[key];
+            if (!data) return;
+            currentKey = key;
+
+            document.getElementById('modal-sub').textContent = data.sub;
+            document.getElementById('modal-title').textContent = data.title;
+            const pdfBtn = document.getElementById('modal-pdf-link');
+            pdfBtn.href = data.pdf;
+            pdfBtn.textContent = 'Mở ' + data.pdf + ' ↗';
+
+            const body = document.getElementById('modal-body');
+            body.innerHTML = '';
+            data.notes.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'modal-item';
+                div.textContent = item;
+                body.appendChild(div);
+            });
+
+            if (data.extraLink) {
+                const a = document.createElement('a');
+                a.className = 'modal-extra-link';
+                a.href = data.extraLink.url;
+                a.target = '_blank';
+                a.rel = 'noopener';
+                a.textContent = data.extraLink.label;
+                body.appendChild(a);
+            }
+
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        prevBtn.addEventListener('click', () => {
+            const idx = weekOrder.indexOf(currentKey);
+            const prevIdx = (idx - 1 + weekOrder.length) % weekOrder.length;
+            openModal(weekOrder[prevIdx]);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            const idx = weekOrder.indexOf(currentKey);
+            const nextIdx = (idx + 1) % weekOrder.length;
+            openModal(weekOrder[nextIdx]);
+        });
+
+        function handleKey(event, key) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                openModal(key);
+            }
+        }
+
+        window.addEventListener('click', e => {
+            if (e.target === modal) closeModal();
+        });
+
+        window.addEventListener('keydown', e => {
+            if (modal.style.display === 'block') {
+                if (e.key === 'Escape') closeModal();
+                if (e.key === 'ArrowLeft') prevBtn.click();
+                if (e.key === 'ArrowRight') nextBtn.click();
+            }
+        });
+    </script>
+</body>
+</html>
